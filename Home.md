@@ -1,6 +1,7 @@
 # Welcome to the appDermis wiki!
 
 ### Project Description
+
 Skin cancer is the cancer you can see. Unlike cancers that develop inside the body, skin cancers form on the outside and are
 usually visible. That’s why skin exams, both at home and with a dermatologist, are especially vital.
 Skin cancer is most common type of cancer. It often start as changes to your skin. It can be cured if it’s found and treated early.
