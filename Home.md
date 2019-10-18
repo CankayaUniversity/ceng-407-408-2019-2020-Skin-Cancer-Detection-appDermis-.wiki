@@ -10,8 +10,7 @@ application, people can consult a doctor before it is too late. The application 
 send notifications to the user to scan his or her skin. Each time a new photo is added, application will compare it with previous
 photos. If there is a change in mole’s shape, color, borders, asymmetry or size it will analyze it. The application will only tell the
 person that he or she should see the doctor. With the personal gallery, users have the option to compare pictures over time and
-easily share their images with a doctor.It won’t make any diagnosis. There are three main types of skin cancer. The application will
-be available for all three types. The application will mostly use image processing methods and CNN.
+easily share their images with a doctor. It won’t make any diagnosis. There are three main types of skin cancer. The application will be available for all three types.
 
 ### Group Members
 * Deniz ÇINAR
