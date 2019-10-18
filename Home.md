@@ -13,3 +13,8 @@ person that he or she should see the doctor. With the personal gallery, users ha
 easily share their images with a doctor.It won’t make any diagnosis. There are three main types of skin cancer. The application will
 be available for all three types. The application will mostly use image processing methods and CNN.
 
+### Group Members
+* Deniz ÇINAR
+* İlayda Selin TÜRK
+* Elif Başak KOÇ
+* Merve TALAKACI
