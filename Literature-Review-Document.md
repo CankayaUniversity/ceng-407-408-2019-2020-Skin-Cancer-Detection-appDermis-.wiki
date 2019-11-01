@@ -20,6 +20,7 @@ Skin cancers account for more than 40% of all malignancies all over the world, a
 ### Segmentation 
 ### Feature Extraction 
 ### Classification 
+
 ### Conclusion
 ### References
 
