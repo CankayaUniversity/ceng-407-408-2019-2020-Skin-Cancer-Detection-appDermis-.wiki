@@ -20,9 +20,9 @@ easily share their images with a doctor. It won’t make any diagnosis. There ar
 * Elif Başak KOÇ
 * Merve TALAKACI
 
-     Advisor: Gül TOKDEMİR
+     Advisor: Dr. Instructor Gül TOKDEMİR
 
-     Co-Advisor: ROYA CHOUPANI
+     Co-Advisor: Dr. Instructor ROYA CHOUPANI
 
 
 
