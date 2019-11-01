@@ -19,4 +19,4 @@
 ### Classification 
 ### Conclusion
 ### References
-[1] “American Cancer Society,” 2018. [Online]. Available: https://www.cancer.org/cancer/ melanoma-skin-cancer/about/key-statistics.html 
+[7] “American Cancer Society,” 2018. [Online]. Available: https://www.cancer.org/cancer/ melanoma-skin-cancer/about/key-statistics.html 
