@@ -17,6 +17,7 @@ easily share their images with a doctor. It won’t make any diagnosis. There ar
 * İlayda Selin TÜRK
 * Elif Başak KOÇ
 * Merve TALAKACI
-
+Advisor: Gül TOKDEMİR
+Co-Advisor: ROYA CHOUPANI
 
 
