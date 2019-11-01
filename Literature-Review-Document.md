@@ -22,4 +22,27 @@ Skin cancers account for more than 40% of all malignancies all over the world, a
 ### Classification 
 ### Conclusion
 ### References
-[7] “American Cancer Society,” 2018. [Online]. Available: https://www.cancer.org/cancer/ melanoma-skin-cancer/about/key-statistics.html 
+
+   **[1]** Uzma Bano Ansari, Tanuja Sarode “Skin Cancer Detection Using Image Processing”,
+International Research Journal of Engineering and Technology , Vol. 4, Issue 4, April 2017.
+
+   **[2]** Hiam Alquran, Isam Abu Qasmieh , et al. “The Melanoma Skin Cancer Detection and
+Classification using Support Vector Machine”, 2017 IEEE Jordan Conference on Applied
+Electrical Engineering and Computing Technologies, 2017
+
+   **[3]** Pratik Dubal, Sankirtan Bhatt, Chaitanya Joglekar and Dr. Sonali Patil “Skin Cancer
+Detection and Classification”, 2017 6th International Conference on Electrical Engineering
+Informatics, 2017
+
+   **[4]** Akila Victor and Muhammad Rukunuddin Ghalib “Automatic Detection and Classification
+of Skin Cancer”,International Journal of Intelligent Engineering and Systems, June 2017
+
+   **[5]** Enakshi Jana, Dr.Ravi Subban , S. Saraswathi “Research on Skin Cancer Cell
+Detection using Image Processing”, 2017 IEEE International Conference on
+Computational Intelligence and Computing Research (ICCIC), 2017
+
+   **[6]** Abeer Mohamed, Wael A.Mohamed, and Abdel Halim Zekry “Deep Learning Can
+Improve Early Skin Cancer Detection”, INTL JOURNAL OF ELECTRONICS AND
+TELECOMMUNICATIONS, 2019, VOL. 65, NO. 3, PP. 507-512
+
+   **[7]** “American Cancer Society,” 2018. [Online]. Available: https://www.cancer.org/cancer/ melanoma-skin-cancer/about/key-statistics.html 
