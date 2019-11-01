@@ -21,6 +21,7 @@ easily share their images with a doctor. It won’t make any diagnosis. There ar
 * Merve TALAKACI
 
      Advisor: Gül TOKDEMİR
+
      Co-Advisor: ROYA CHOUPANI
 
 
