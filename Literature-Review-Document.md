@@ -16,7 +16,7 @@ Skin cancers account for more than 40% of all malignancies all over the world, a
    According to the American Cancer Society [7], the rates of melanoma have been increasing during the last 30 years. For years, different projects and applications have been developed for early detection of skin cancer. Some projects developed as mobile application and some projects are just machine learning algorithms to classify the type of lesion as melanoma or non-melanoma. But no studies done in this field in Turkey. We will develop a mobile application that users can follow up themselves when they think there is a risk of skin cancer.The application will scan the lesion and tell the user if the situation is risky. At the same time, users can create their own archives in the application so, application will tell the difference between the present and the past, it will make comparisons. It won’t make any diagnosis. 
 	We have made researches covering the last five years for the steps we will follow while developing our application. We have examined many data sets and tried to find the most useful one. In the rest of this article, we explained which methods work better and which algorithms we should use. Five fundamental steps were mentioned; image acquisition, image pre-processing, image segmentation, feature extraction and image classification.
 
-##Image Acquisition
+## Image Acquisition
 Image acquisition can be defined as the action of retrieving an image from some source,
 generally it can be a camera picture, so it can be passed through whatever processes need to
 occur afterward. Performing image acquisition in image processing is always the first step in
