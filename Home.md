@@ -12,12 +12,16 @@ photos. If there is a change in mole’s shape, color, borders, asymmetry or siz
 person that he or she should see the doctor. With the personal gallery, users have the option to compare pictures over time and
 easily share their images with a doctor. It won’t make any diagnosis. There are three main types of skin cancer. The application will be available for all three types.
 
+***
+
 ### Group Members
 * Deniz ÇINAR
 * İlayda Selin TÜRK
 * Elif Başak KOÇ
 * Merve TALAKACI
-Advisor: Gül TOKDEMİR
-Co-Advisor: ROYA CHOUPANI
+    Advisor: Gül TOKDEMİR
+    Co-Advisor: ROYA CHOUPANI
 
 
+
+***
