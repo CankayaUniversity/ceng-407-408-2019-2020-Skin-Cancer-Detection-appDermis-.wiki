@@ -24,11 +24,11 @@ the workflow sequence because, without an image, no processing is possible.
 
 ## Pre-processing
 The main purpose of image pre-processing is to increase readability of images and decrease undesirable distortions such as hair and artifacts. Also pre-processing is used to improve visibility of feature of interest. Therefore, various algorithms enhanced so as to improve performance. 
-* ###  Median Filter 
-* ###  DullRazor  
-* ###  Gamma Correction 
-* ###  Adaptive Histogram Equalization 
-* ###  Gaussian filter 
+* **Median Filter**
+* **DullRazor** 
+* **Gamma Correction**
+* **Adaptive Histogram Equalization** 
+* **Gaussian filter**
 
  
 
