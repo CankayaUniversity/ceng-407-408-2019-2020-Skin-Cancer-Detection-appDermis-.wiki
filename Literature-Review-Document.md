@@ -31,7 +31,7 @@ The main purpose of image pre-processing is to increase readability of images an
 
      In the literature[1] [4] [5] [14], Median Filter is used to remove hair and noise from an image. One of the non-linear digital filtering technique is median filter. The esential aim is used to improve results of afterward processing tecniques. Median filters works like this; entire image pixels are considered by median filter. It specifies whether or not it is representative of its region and it is replaced region's pixel values with median value. Median filter is the most proper technique for medical images. 
 
-* **DullRazor** 
+* **DullRazor Software** 
 
      In the literature[5][16], DullRazor is used by authors. The software uses to aim remove unwanted noise from an image. DullRazor Software consists of 3 steps. 
 
