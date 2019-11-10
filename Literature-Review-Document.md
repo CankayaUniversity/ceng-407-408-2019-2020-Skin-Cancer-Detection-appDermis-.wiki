@@ -39,9 +39,13 @@ The main purpose of image pre-processing is to increase readability of images an
     2. It confirms shape of noise pixels and replaced confirmed pixels. Bilinear interpolation is used for this step.
     3. The DullRazor Software smooths replaced noise pixels by adaptive median filter.
 
+**Contrast Enhancement**
+
+   Contrast enhancement is a technique to improve the visualization of images[5]. Original image with low contrast does not give better results so image visibility is increased by contrast enhancement. One of the contrast enhancement algorithm is Contrast Limited Adaptive Histogram Equalization (CLAHE). Contrast Limited Adaptive Histogram Equalization is applied on the image to get a contrast enhanced image, from which accurate features can be derived [14]. Every pixel of image is processed and the image contrast is improved. The output image is highly suitable for other process precisely.
+
 **Other Image Enhancement Methods**
 
-   Contrast Limited Adaptive Histogram Equalization is applied on the image to get a contrast enhanced image, from which accurate features can be derived [14]. Every pixel of image is processed and the image contrast is improved. The output image is highly suitable for other process precisely. Gaussian filter [15], is used to reduce noise from an image. Also it used to smooth and blur images. Karhunen-loeve Transformation, Corner Space Transformation and Luminance Transformation [13] and Image Uneven Illumination Correction [16],Corner Detection[16] are used for increase quality of image. 
+   Gaussian filter [15], is used to reduce noise from an image. Also it used to smooth and blur images. Karhunen-loeve Transformation, Corner Space Transformation and Luminance Transformation [13] and Image Uneven Illumination Correction [16],Corner Detection[16] are used for increase quality of image. 
 
 
 
@@ -59,6 +63,7 @@ SVM is a supervised learning model. SVM is also a binary classification algorith
 
   
 ## Conclusion
+
 ## References
 
    **[1]** Uzma Bano Ansari, Tanuja Sarode “Skin Cancer Detection Using Image Processing”,
