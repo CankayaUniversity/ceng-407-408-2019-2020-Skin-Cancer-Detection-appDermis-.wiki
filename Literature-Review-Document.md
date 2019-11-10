@@ -31,15 +31,15 @@ The main purpose of image pre-processing is to increase readability of images an
 
 * **DullRazor** 
 
-     In the literature[5][başak?], DullRazor is used by authors. The software uses to aim remove unwanted noise from an image. DullRazor Software consists of 3 steps. 
+     In the literature[5][başak?], DullRazor is used by authors. The software uses to aim remove unwanted distortions from an image. DullRazor Software consists of 3 steps. 
 
     1. Noise such as hair is defined by grayscale morphological closing operations. 
     2. It confirms shape of noise pixels and replaced confirmed pixels. Bilinear interpolation is used for this step.
     3. The DullRazor Software smooths replaced noise pixels by adaptive median filter.
 
-* **Contrast Limited Adaptive Histogram Equalization** 
+* **Adaptive Histogram Equalization** 
 
-    .  
+    In 2014, Santosh Achakanallı[14], is used Adaptive Histogram Equelization.  
 
 * **Gaussian filter**
 * **Image Uneven Illumination Correction**
@@ -54,9 +54,11 @@ The main purpose of image pre-processing is to increase readability of images an
 
 ## Feature Extraction 
 ## Classification 
-After the feature extraction step, finally, we will use image classification to decide the lesion is cancerous or noncancerous. Last five years, most of the resarches showed machine learning and deep learning algorithms are the best way to detect skin cancer. After researching, classification algorithms with the highest accuracy value will be used in our mobile application.
+After the feature extraction step, finally, we will use image classification to decide the lesion is cancerous or noncancerous. Last five years, most of the research showed machine learning and deep learning algorithms are the best way to detect skin cancer. After researching, classification algorithms with the highest accuracy value will be used in our mobile application. Every research has a different number of and type of classes. 
 * #### Convolutional Neural Networks (CNNs):
 There are different CNN Models and they all have different results. AlexNet, GoogLeNet, VGG, ResNet are the most popular ones. 
+
+* #### Support Vector Machine (SVM): SVM is a supervised learning model. SVM is also a binary classification algorithm. Which means, the result can only belong to one of the two classes. In our case, classes will be cancerous and noncancerous.  The purpose of  SVM  is to create hyperplane that separates two classes with a maximum gap between them [1]. Support Vector Machine requires training data in the form of instances called feature vectors and data output instances called labels [2]. Like the other algorithms, data is divided into two parts: training and test. The SVM algorithm is useful for noisy data and big data sets. For better CPU performance with large data sets, we can also use Linear SVM. In some cases, SVM is biased toward the class with a greater population [16]. 
 
 
   
@@ -119,4 +121,6 @@ Deep Learning Algorithms (J. Premaladha &amp; K. S. Ravichandran), 2016
    **[15]** Computer-Aided Diagnosis of Micro-Malignant Melanoma Lesions Applying Support
 Vector Machines (Joanna Jaworek-Korjakowska), 2016
 
-  
+   **[16]** Melanoma Recognition in Dermoscopy Images Using Lesion’s Peripheral Region Information (Neda Zamani Tajeddin , Babak Mohammadzadeh Asl), 2018
+
+
