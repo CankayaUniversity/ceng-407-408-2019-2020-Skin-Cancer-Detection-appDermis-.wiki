@@ -46,11 +46,12 @@ The main purpose of image pre-processing is to increase readability of images an
 
 
 ## Feature Extraction 
+
 ## Classification 
 After the feature extraction step, finally, we will use image classification to decide the lesion is cancerous or noncancerous. Last five years, most of the research showed machine learning and deep learning algorithms are the best way to detect skin cancer. After researching, classification algorithms with the highest accuracy value will be used in our mobile application. Every research has a different number of and type of classes. 
 
 * #### Convolutional Neural Networks (CNNs):
-There are different CNN Models and they all have different results. AlexNet, GoogLeNet, VGG, ResNet are the most popular ones. 
+Deep learning, particularly the convolutional neural network (CNN), has been widely applied to unravel several issues in computer vision [6]. There are different CNN architectures and they all have different results. AlexNet, GoogLeNet, VGG, ResNet are the most popular ones. Some of these architectures (e.g. GoogLeNet, ResNet) are available as pre-trained models also which were initially trained on approximately 1.28 million natural images from the dataset ImageNet. Thus, architectures can use the weights and biases from these pre-trained models. That is, if we fine-tune all the layers of these models by going on with the backpropagation using our data, they can be applied to our specific classification task, as well. Other architectures as AlexNet and VGGNet are initialized so that their weights and biases are not influenced by visual information which may differ from skin images [17].
 
 * #### Support Vector Machine (SVM): 
 SVM is a supervised learning model. SVM is also a binary classification algorithm. Which means, the result can only belong to one of the two classes. In our case, classes will be cancerous and noncancerous.  The purpose of  SVM  is to create hyperplane that separates two classes with a maximum gap between them [1]. Support Vector Machine requires training data in the form of instances called feature vectors and data output instances called labels [2]. Like the other algorithms, data is divided into two parts: training and test. The SVM algorithm is useful for noisy data and big data sets. For better CPU performance with large data sets, we can also use Linear SVM. In some cases, SVM is biased toward the class with a greater population [16]. 
@@ -117,5 +118,7 @@ Deep Learning Algorithms (J. Premaladha &amp; K. S. Ravichandran), 2016
 Vector Machines (Joanna Jaworek-Korjakowska), 2016
 
    **[16]** Melanoma Recognition in Dermoscopy Images Using Lesion’s Peripheral Region Information (Neda Zamani Tajeddin , Babak Mohammadzadeh Asl), 2018
+
+   **[17]** Skin lesion classification with ensembles of deep convolutional neural networks (Balazs Harangi), 2018
 
 
