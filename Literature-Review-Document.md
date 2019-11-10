@@ -31,15 +31,15 @@ The main purpose of image pre-processing is to increase readability of images an
 
 * **DullRazor** 
 
-     In the literature[5][başak?], DullRazor is used by authors. The software uses to aim remove unwanted distortions from an image. DullRazor Software consists of 3 steps. 
+     In the literature[5][başak?], DullRazor is used by authors. The software uses to aim remove unwanted noise from an image. DullRazor Software consists of 3 steps. 
 
     1. Noise such as hair is defined by grayscale morphological closing operations. 
     2. It confirms shape of noise pixels and replaced confirmed pixels. Bilinear interpolation is used for this step.
     3. The DullRazor Software smooths replaced noise pixels by adaptive median filter.
 
-* **Adaptive Histogram Equalization** 
+* **Contrast Limited Adaptive Histogram Equalization** 
 
-    In 2014, Santosh Achakanallı[14], is used Adaptive Histogram Equelization.  
+    .  
 
 * **Gaussian filter**
 * **Image Uneven Illumination Correction**
@@ -85,60 +85,38 @@ Computational Intelligence and Computing Research (ICCIC), 2017
 Improve Early Skin Cancer Detection”, INTL JOURNAL OF ELECTRONICS AND
 TELECOMMUNICATIONS, 2019, VOL. 65, NO. 3, PP. 507-512
 
-   **[7]** “American Cancer Society,” 2018. [Online]. Available: https://www.cancer.org/cancer/ melanoma-skin-cancer/about/key-statistics.html 
-
-   **[8]** Uzma Bano Ansari, Tanuja Sarode “Skin Cancer Detection Using Image Processing”,
-International Research Journal of Engineering and Technology , Vol. 4, Issue 4, April 2017.
-
-   **[9]** Hiam Alquran, Isam Abu Qasmieh , et al. “The Melanoma Skin Cancer Detection and
-Classification using Support Vector Machine”, 2017 IEEE Jordan Conference on Applied
-Electrical Engineering and Computing Technologies, 2017
-
-   **[10]** Pratik Dubal, Sankirtan Bhatt, Chaitanya Joglekar and Dr. Sonali Patil “Skin Cancer
-Detection and Classification”, 2017 6th International Conference on Electrical Engineering
-Informatics, 2017
-
-   **[11]** Akila Victor and Muhammad Rukunuddin Ghalib “Automatic Detection and Classification
-of Skin Cancer”,International Journal of Intelligent Engineering and Systems, June 2017
-
-   **[12]** Enakshi Jana, Dr.Ravi Subban , S. Saraswathi “Research on Skin Cancer Cell
-Detection using Image Processing”, 2017 IEEE International Conference on
-Computational Intelligence and Computing Research (ICCIC), 2017
-
-   **[13]** Abeer Mohamed, Wael A.Mohamed, and Abdel Halim Zekry “Deep Learning Can
-Improve Early Skin Cancer Detection”, INTL JOURNAL OF ELECTRONICS AND
-TELECOMMUNICATIONS, 2019, VOL. 65, NO. 3, PP. 507-512
-
-   **[14]** Santosh Achakanallı, G. Sadashivappa “Statistical Analysis Of Skin Cancer Image”
+   **[7]** Santosh Achakanallı, G. Sadashivappa “Statistical Analysis Of Skin Cancer Image”
 International Journal of Electronics and Communication Engineering (IJECE), Vol. 3,
 Issue 3, 2014
 
-   **[15]** Shivangi Jain, Vandana jagtap, Nitin Pise “Computer Aided Melanoma Skin Cancer
+   **[8]** Shivangi Jain, Vandana jagtap, Nitin Pise “Computer Aided Melanoma Skin Cancer
 Detection Using Image Processing”, International Conference on Intelligent Computing,
 Communication &amp; Convergence (ICCC), 2015
 
-   **[16]** Omar Abuzaghleh, Buket D. Barkana and Miad Faezipour “Automated Skin Lesion
+   **[9]** Omar Abuzaghleh, Buket D. Barkana and Miad Faezipour “Automated Skin Lesion
 Analysis Based on Color and Shape Geometry Feature Set for Melanoma Early
 Detection and Prevention”, IEEE, 2014
 
-   **[17]** Miss Pooja Koli, Prof. S. S. Ingaleshwar, Nagraj V. Dharwadkar ”Computer Aided
+   **[10]** Miss Pooja Koli, Prof. S. S. Ingaleshwar, Nagraj V. Dharwadkar ”Computer Aided
 Melanoma Detection Using GLCM matrix Analysis”, International Conference on
 Advancements in Computing &amp; Management (ICACM) ,2019
 
-   **[18]** A.P. Kassianos, J.D. Emery, P. Murchie and F.M. Walter “Smartphone Applications
+   **[11]** A.P. Kassianos, J.D. Emery, P. Murchie and F.M. Walter “Smartphone Applications
 For Melanoma Detection By Community, Patient And Generalist Clinician Users: A
 Review”, British Journal of Dermatology (2015) 172, 2015
 
-   **[19]** T. Maier, D. Kulichova, K. Schotten, R. Astrid, T. Ruzicka, C. Berking, A. Udrea
+   **[12]** T. Maier, D. Kulichova, K. Schotten, R. Astrid, T. Ruzicka, C. Berking, A. Udrea
 “Accuracy of a Smartphone Application Using Fractal Image Analysis of Pigmented
 Moles Compared to Clinical Diagnosis and Histological Result”,European Academy of
 Dermatology and Venereology(JEADV), 2014
 
-   **[20]** N. Durga Rao et al. Int. Journal of Engineering Research and Application,’’Skin
+   **[13]** N. Durga Rao et al. Int. Journal of Engineering Research and Application,’’Skin
 Cancer Detection’’ 2016
 
-   **[21]** Novel Approaches for Diagnosing Melanoma Skin Lesions Through Supervised and
+   **[14]** Novel Approaches for Diagnosing Melanoma Skin Lesions Through Supervised and
 Deep Learning Algorithms (J. Premaladha &amp; K. S. Ravichandran), 2016
 
-   **[22]** Computer-Aided Diagnosis of Micro-Malignant Melanoma Lesions Applying Support
+   **[15]** Computer-Aided Diagnosis of Micro-Malignant Melanoma Lesions Applying Support
 Vector Machines (Joanna Jaworek-Korjakowska), 2016
+
+  
