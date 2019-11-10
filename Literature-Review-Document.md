@@ -33,32 +33,17 @@ The main purpose of image pre-processing is to increase readability of images an
 
 * **DullRazor** 
 
-     In the literature[5][başak?], DullRazor is used by authors. The software uses to aim remove unwanted noise from an image. DullRazor Software consists of 3 steps. 
+     In the literature[5][16], DullRazor is used by authors. The software uses to aim remove unwanted noise from an image. DullRazor Software consists of 3 steps. 
 
     1. Noise such as hair is defined by grayscale morphological closing operations. 
     2. It confirms shape of noise pixels and replaced confirmed pixels. Bilinear interpolation is used for this step.
     3. The DullRazor Software smooths replaced noise pixels by adaptive median filter.
 
-* **Gaussian Filter**
-
-
-
 **Other Image Enhancement Methods**
 
-     Contrast Limited Adaptive Histogram Equalization is applied on the image to get a contrast enhanced image, from which accurate features can be derived [14]. Every pixel of image is processed and the image contrast is improved. The output image is highly suitable for other process precisely. Gaussian filter [15], is used to reduce noise from an image. Also it used to smooth and blur images.  
+   Contrast Limited Adaptive Histogram Equalization is applied on the image to get a contrast enhanced image, from which accurate features can be derived [14]. Every pixel of image is processed and the image contrast is improved. The output image is highly suitable for other process precisely. Gaussian filter [15], is used to reduce noise from an image. Also it used to smooth and blur images. Karhunen-loeve Transformation, Corner Space Transformation and Luminance Transformation [13] and Image Uneven Illumination Correction [16],Corner Detection[16] are used for increase quality of image. 
 
 
-
-* **Image Uneven Illumination Correction**
-* **Corner Detection**
-* **Karhunen-loeve Transformation**
-* **Color space transformation**
-* **Luminance transformation**
-
-
-
-
- 
 
 ## Feature Extraction 
 ## Classification 
