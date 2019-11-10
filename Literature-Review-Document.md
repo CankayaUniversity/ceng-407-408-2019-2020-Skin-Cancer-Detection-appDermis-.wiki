@@ -24,11 +24,30 @@ the workflow sequence because, without an image, no processing is possible.
 
 ## Pre-processing
 The main purpose of image pre-processing is to increase readability of images and decrease undesirable distortions such as hair and artifacts. Also pre-processing is used to improve visibility of feature of interest. Therefore, various algorithms enhanced so as to improve performance. 
+
 * **Median Filter**
+
+     In the literature[1] [4] [5], Median Filter is used to remove hair and noise from an image. One of the non-linear digital filtering technique is median filter. The esential aim is used to improve results of afterward processing tecniques. Median filters works like this; entire image pixels are considered by median filter. It specifies whether or not it is representative of its region and it is replaced region's pixel values with median value.
+
 * **DullRazor** 
-* **Gamma Correction**
+
+     In the literature[5][başak?], DullRazor is used by authors. The software uses to aim remove unwanted distortions from an image. DullRazor Software consists of 3 steps. 
+
+    1. Noise such as hair is defined by grayscale morphological closing operations. 
+    2. It confirms shape of noise pixels and replaced confirmed pixels. Bilinear interpolation is used for this step.
+    3. The DullRazor Software smooths replaced noise pixels by adaptive median filter.
+
 * **Adaptive Histogram Equalization** 
+    In 2014, Santosh Achakanallı[14], is used Adaptive Histogram Equelization.  
+
 * **Gaussian filter**
+* **Image Uneven Illumination Correction**
+* **Corner Detection**
+* **Karhunen-loeve Transformation**
+* **Color space transformation**
+* **Luminance transformation**
+
+
 
  
 
@@ -37,8 +56,6 @@ The main purpose of image pre-processing is to increase readability of images an
 After the feature extraction step, finally, we will use image classification to decide the lesion is cancerous or noncancerous. Last five years, most of the resarches showed machine learning and deep learning algorithms are the best way to detect skin cancer. After researching, classification algorithms with the highest accuracy value will be used in our mobile application.
 * #### Convolutional Neural Networks (CNNs):
 There are different CNN Models and they all have different results. AlexNet, GoogLeNet, VGG, ResNet are the most popular ones. 
-* #### SVM:
-* #### Artificial Neural Network (ANN):
 
 
   
