@@ -37,6 +37,8 @@ The main purpose of image pre-processing is to increase readability of images an
 After the feature extraction step, finally, we will use image classification to decide the lesion is cancerous or noncancerous. Last five years, most of the resarches showed machine learning and deep learning algorithms are the best way to detect skin cancer. After researching, classification algorithms with the highest accuracy value will be used in our mobile application.
 * #### Convolutional Neural Networks (CNNs):
 There are different CNN Models and they all have different results. AlexNet, GoogLeNet, VGG, ResNet are the most popular ones. 
+* #### SVM:
+* #### Artificial Neural Network (ANN):
 
 
   
