@@ -38,6 +38,7 @@ The main purpose of image pre-processing is to increase readability of images an
     3. The DullRazor Software smooths replaced noise pixels by adaptive median filter.
 
 * **Adaptive Histogram Equalization** 
+
     In 2014, Santosh Achakanallı[14], is used Adaptive Histogram Equelization.  
 
 * **Gaussian filter**
