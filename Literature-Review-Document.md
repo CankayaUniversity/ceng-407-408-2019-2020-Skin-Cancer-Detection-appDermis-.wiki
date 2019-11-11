@@ -56,7 +56,10 @@ Segmentation is the process of parting an image into significant specks, like th
 The feature extraction phase might be noted as data compression that  extracts extra and disinterested information while protecting suitable information. Features selected in order to the calculation of detected skin moles are based on the information and experimentation regarding to the properties and variations in look among the benign and malignant skin lesions. However, to discover the most unnecessary and efficent features, it extracts a large number of initial features.
 * ####   Gray level co-occurrence matrix (GLCM)
 The GLCM is a tabulation of how frequently several combinations of pixel luminance values (grey levels) be formed in a certain pixel pairing of image. Using a two-dimensional gray-level co-occurrence matrix is mostly and widely used in the area of texture analysis for finding the locative dependence of brightness (gray-level) values, that helps to find worthy information about the neighboring pixels in an image. The features extracted based on GLCM are: contrast, energy, homogeneity, correlation along with other statistical parameters such as mean, skewness, and kurtosis[7][10][15][16].
- 
+
+* #### ABCD scale
+The ABCD (Asymmetry, Border irregularities, Color variation and Diameter) criteria is used by medical doctors for diagnosing.Every criterias are multiplied with a dedicated weight factor to product Total Dermoscopy Score (TDS). TDS values smaller than 4.75 shows benign melanocytic lesion, values between 4.8 and 5.45 shows a doubtful lesion, and values of 5.45 or larger are extremely possible of melanoma.Formula for TDS: [(A score x 1.3) + (B score x 0.1) + (C score x 0.5) + (D score x 0.5)].
+
 
 ## Classification 
 After the feature extraction step, finally, we will use image classification to decide the lesion is cancerous or noncancerous. Last five years, most of the research showed machine learning and deep learning algorithms are the best way to detect skin cancer. After researching, classification algorithms with the highest accuracy value will be used in our mobile application. Every research has a different number of and type of classes. 
