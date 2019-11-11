@@ -51,7 +51,9 @@ The main purpose of image pre-processing is to increase readability of images an
 
 ## Feature Extraction
 The feature extraction phase might be noted as data compression that  extracts extra and disinterested information while protecting suitable information. Features selected in order to the calculation of detected skin moles are based on the information and experimentation regarding to the properties and variations in look among the benign and malignant skin lesions. However, to discover the most unnecessary and efficent features, it extracts a large number of initial features.
-
+* ####   Gray level co-occurrence matrix (GLCM)
+The GLCM is a tabulation of how frequently several combinations of pixel luminance values (grey levels) be formed in a certain pixel pairing of image. Using a two-dimensional gray-level co-occurrence matrix is mostly and widely used in the area of texture analysis for finding the locative dependence of brightness (gray-level) values, that helps to find worthy information about the neighboring pixels in an image. The features extracted based on GLCM are: contrast, energy, homogeneity, correlation along with other statistical parameters such as mean, skewness, and kurtosis.
+ 
 
 ## Classification 
 After the feature extraction step, finally, we will use image classification to decide the lesion is cancerous or noncancerous. Last five years, most of the research showed machine learning and deep learning algorithms are the best way to detect skin cancer. After researching, classification algorithms with the highest accuracy value will be used in our mobile application. Every research has a different number of and type of classes. 
