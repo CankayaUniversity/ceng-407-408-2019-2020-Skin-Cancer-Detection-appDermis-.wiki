@@ -64,6 +64,13 @@ SVM is a supervised learning model. SVM is also a binary classification algorith
   
 ## Conclusion
 
+| **Reference** | **Pre-Processing Methods** | **Feature Extraction** | **Classification** | **Accuracy**|
+| --- | --- | --- | --- | --- |
+||||| |
+
+
+
+
 ## References
 
    **[1]** Uzma Bano Ansari, Tanuja Sarode “Skin Cancer Detection Using Image Processing”,
