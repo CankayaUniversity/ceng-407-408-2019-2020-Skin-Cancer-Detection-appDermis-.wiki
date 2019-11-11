@@ -47,7 +47,7 @@ The main purpose of image pre-processing is to increase readability of images an
 
    Gaussian filter [15], is used to reduce noise from an image. Also it used to smooth and blur images. Karhunen-loeve Transformation, Corner Space Transformation and Luminance Transformation [13] and Image Uneven Illumination Correction [16],Corner Detection[16] are used for increase quality of image. 
 
-##Image Segmentation
+## Image Segmentation
 
 
 
