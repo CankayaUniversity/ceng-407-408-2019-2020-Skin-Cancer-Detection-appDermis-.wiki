@@ -52,9 +52,10 @@ The main purpose of image pre-processing is to increase readability of images an
    Gaussian filter [15], is used to reduce noise from an image. Also it used to smooth and blur images. Karhunen-loeve Transformation, Corner Space Transformation and Luminance Transformation [13] and Image Uneven Illumination Correction [16],Corner Detection[16] are used for increase quality of image. 
 
 ## Image Segmentation
-Segmentation is the process of parting an image into significant specks, like the needed zone is segmented, from that can infer the essential information for upward processing.It simplifies description of an image so it makes easier to analyze.
+Segmentation is the process of parting an image into significant specks, like the needed zone is segmented, from that can infer the essential information for upward processing.It simplifies description of an image so it makes easier to analyze.Image segmentation is the operation of partition or gathering an image into several pieces.
 * #### Otsu's Method
-OTSU algorithm is an automatic threshold election region-based segmentation technique. It is commonly used because of its simplicity and effect and expected in finding the optimum value for the universal threshold.
+OTSU algorithm is an automatic threshold election region-based segmentation technique. It is commonly used because of its simplicity and effect and expected in finding the optimum value for the universal threshold.It is based principally over the image histogram, looking at the values of pixel and the zones to segment out, fairly than the image edges. It tries segmenting it by exercising the variance on each of the least classes. The process suits fine with images with two pixels classes, following a bi-modal histogram distribution.[2][4][3][14][9]
+
 
 
 
