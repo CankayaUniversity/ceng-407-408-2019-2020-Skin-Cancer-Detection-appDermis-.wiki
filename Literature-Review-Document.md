@@ -78,7 +78,7 @@ SVM is a supervised learning model. SVM is also a binary classification algorith
   
 ## Conclusion
 
-   We identify more than 15 works in this literature review and we selected "top papers" as shown in table. According to the table, . . . . . . . algorithms and methods are highly convenient to use for detection of skin cancer.    
+   We identify more than 15 works in this literature review and we selected "top papers" as shown in table. According to the table, these algorithms and methods are highly convenient to use for detection of skin cancer.    
 
 | **Reference** | **Pre-Processing Methods** | **Feature Extraction** | **Classification** | **Accuracy**|
 | --- | --- | --- | --- | --- |
