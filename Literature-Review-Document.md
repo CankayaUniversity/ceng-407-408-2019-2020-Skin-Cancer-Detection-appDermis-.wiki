@@ -26,7 +26,7 @@ the workflow sequence because, without an image, no processing is possible.
 The main purpose of image pre-processing is to increase readability of images and decrease undesirable distortions such as hair and artifacts. Also pre-processing is used to improve visibility of feature of interest. Therefore, various algorithms enhanced so as to improve performance. 
 
 **Grayscale Conversion**
- Grayscale image is 8 bit image and each pixel includes 256 shades of gray combination. Grayscale  images  are more  easy and more faster to process than coloured images[1]. Due to this reason, entire pre-procesing methods are applied on grayscale images. 
+    Grayscale image is 8 bit image and each pixel includes 256 shades of gray combination. Grayscale  images  are more  easy and more faster to process than coloured images[1]. Due to this reason, entire pre-procesing methods are applied on grayscale images. 
 
 **Hair Removal Methods**
 
