@@ -53,6 +53,9 @@ The main purpose of image pre-processing is to increase readability of images an
 
 ## Image Segmentation
 Segmentation is the process of parting an image into significant specks, like the needed zone is segmented, from that can infer the essential information for upward processing.It simplifies description of an image so it makes easier to analyze.
+*## Otsu's Method
+OTSU algorithm is an automatic threshold election region-based segmentation technique. It is commonly used because of its simplicity and effect and expected in finding the optimum value for the universal threshold.
+
 
 
 
