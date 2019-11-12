@@ -10,7 +10,7 @@
 ## Abstract
 Skin cancers account for more than 40% of all malignancies all over the world, and the incidence continues to rise. Melanoma is considered the most dangerous type of skin cancer. There is a necessity to make decision support systems to detect it while it is still in early phases. Nevertheless, growing such kind of systems are challenging and complicated subject for researchers. Many Computer Aided- Diagnosis (CAD) systems have been recommended in the past two ten years to increment the correctness of melanoma finding. In this paper, we survey broad the Skin Cancer Detection literature. We identify more than 15 works determined by using PubMed, Google Scholar search tool, IEEE Xplore Digital Library conferences and journals.
 
- **Keywords**: **Skin Cancer, Mobile Aplication**
+ **Keywords**: **Skin Cancer, Mobile Aplication, Classification, Melanoma, Feature Extracion, Segmentation**
 
 ## Introduction 
    According to the American Cancer Society [7], the rates of melanoma have been increasing during the last 30 years. For years, different projects and applications have been developed for early detection of skin cancer. Some projects developed as mobile application and some projects are just machine learning algorithms to classify the type of lesion as melanoma or non-melanoma. But no studies done in this field in Turkey. We will develop a mobile application that users can follow up themselves when they think there is a risk of skin cancer.The application will scan the lesion and tell the user if the situation is risky. At the same time, users can create their own archives in the application so, application will tell the difference between the present and the past, it will make comparisons. It won’t make any diagnosis. 
