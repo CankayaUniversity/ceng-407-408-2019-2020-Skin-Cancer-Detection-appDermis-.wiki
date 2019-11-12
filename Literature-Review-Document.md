@@ -8,7 +8,7 @@
 
 
 ## Abstract
-Skin cancers account for more than 40% of all malignancies all over the world, and the incidence continues to rise. Melanoma is considered the most dangerous type of skin cancer. There is a necessity to make decision support systems to detect it while it is still in early phases. Nevertheless, growing such kind of systems are challenging and complicated subject for researchers. Many Computer Aided- Diagnosis (CAD) systems have been recommended in the past two ten years to increment the correctness of melanoma finding. In this paper, we survey broad the Skin Cancer Detection literature. We identify more than 20 works determined by using PubMed, Google Scholar search tool, IEEE Xplore Digital Library conferences and journals.
+Skin cancers account for more than 40% of all malignancies all over the world, and the incidence continues to rise. Melanoma is considered the most dangerous type of skin cancer. There is a necessity to make decision support systems to detect it while it is still in early phases. Nevertheless, growing such kind of systems are challenging and complicated subject for researchers. Many Computer Aided- Diagnosis (CAD) systems have been recommended in the past two ten years to increment the correctness of melanoma finding. In this paper, we survey broad the Skin Cancer Detection literature. We identify more than 15 works determined by using PubMed, Google Scholar search tool, IEEE Xplore Digital Library conferences and journals.
 
  **Keywords**: **Skin Cancer, Mobile Aplication**
 
@@ -77,6 +77,8 @@ SVM is a supervised learning model. SVM is also a binary classification algorith
 
   
 ## Conclusion
+
+   We identify more than 15 works in this literature review and we selected "top papers" as shown in table. According to the table, . . . . . . . algorithms and methods are highly convenient to use for detection of skin cancer.    
 
 | **Reference** | **Pre-Processing Methods** | **Feature Extraction** | **Classification** | **Accuracy**|
 | --- | --- | --- | --- | --- |
