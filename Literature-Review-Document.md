@@ -88,6 +88,8 @@ SVM is a supervised learning model. SVM is also a binary classification algorith
 | --- | --- | --- | --- | --- |
 |[1]|Median Filter|GLCM|SVM| 95%|
 [14]|Clahe&Median Filter|GLCM|SVM| 90.44%|
+[7] |Resizing|GLCM|ANN|88%|
+
 
 
 
