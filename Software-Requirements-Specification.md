@@ -9,8 +9,7 @@ explanation of the requirements for the “AppDermis” app. It will define the 
 
   **1.2 Scope of Project**
 
-   This app will help the people who has suspicion for  mole on their body. AppDermis intends to give a struggle towards one of the most mortal illness, skin cancer.
-
+   This app will help the people who has suspicion about melanoma for  mole on their body. AppDermis intends to give a struggle towards one of the most mortal illness, skin cancer. The application will scan the lesion and tell if the situation is in risky. At the same time, users can create their own records in the application so, it will notify the difference among the current and the previous situation, it will make comparisons. It won’t make any diagnosis. The app classes each photo as either high or low risk.
    **1.3 Glossary**
 
    **1.4 References**
