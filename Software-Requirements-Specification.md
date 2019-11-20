@@ -3,7 +3,8 @@
 ### 1. INTRODUCTION 
 
   **1.1 Purpose**
-   \The main purpose of this document is to give a elaborate 
+
+   The main purpose of this document is to give a elaborate 
 explanation of the requirements for the “AppDermis” app. It will define the purpose and fulfil representation for the progress of system. It will additionally clarify system limitations, interfaces. This document is mainly designed to be proposed to the stakeholders and the developers of the system. 
 
   **1.2 Scope of Project**
