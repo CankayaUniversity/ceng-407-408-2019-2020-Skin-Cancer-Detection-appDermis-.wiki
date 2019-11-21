@@ -17,7 +17,7 @@ explanation of the requirements for the “AppDermis” app. It will define the 
    **1.3 Glossary**
 
          | Term | Definition |
-         | Software Requirements Specification | A document that entirely defines whole functions of a proposed system and the limitations under which it must operate. Of an example, this document. |
+         | Software Requirements Specification |  |
          | `git status` | List all *new or modified* files |
          | `git diff` | Show file differences that **haven't been** staged |
 
