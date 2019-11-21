@@ -64,8 +64,11 @@ The rest of this document contains two chapters. The second chapter, the Overall
 
 
   ### **2.2 Product Functions**
- * Sign-up:People who want to use this application, have to give informations to agree to become involved. These informations are name, surname,  e-mail, password, date of birth and skin colour.
+* Sign-up: People who want to use this application, have to give informations to agree to become involved. These informations are name, surname,  e-mail, password, date of birth and skin colour.
 
+*  Sign In: After user completes his/her registration to system, they can enter by e-mail and password.
+
+*  Sign Out: If a user wants to sign out from system. They can do this operation by clicking the sign out button.
 
   ### **2.3 Constraints**
 
