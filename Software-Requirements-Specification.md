@@ -38,42 +38,39 @@ The rest of this document contains two chapters. The second chapter, the Overall
 
 ## 2. OVERALL DESCRIPTION 
 
+### 2.1 Product Perspective
+Appdermis project is a mobile application aimed at early detection of skin cancer.  Users can get information about skin cancer risk by taking a picture of their moles or adding pictures from the gallery.
+### 2.1.1 System Interfaces:
+### 2.1.2 User Interfaces:
+This mobile application is developed for everyone who want use. Users can download  mobile application from mobile application store. After downloading the mobile application, users should be register to the system. After login to the mobile application, the main menu appears. The main menu is divided into sub-parts such as adding a new mole picture, adding mole picture from the gallery, updating personal information.
+### 2.1.3 Hardware Interfaces:
+No hardware interfaces needed to run this software
+### 2.1.4 Software Interfaces:
+The application will work on Android, hence there will be no need another software interfaces.
+### 2.1.5 Communication Interfaces:
+There is an internet connection is required to run this software.
+### 2.1.6 Memory:
+Our application's minimum system requirements:
+50 Mb or more memory
+1.4 GHz Cpu – Quad Core or above
+2 GB or more RAM
+Android 6.0 (Marshmallow) or above Operating System
+Stable Internet Connection
+### 2.1.7 Operations:
 
-### **2.1 Product Perspective**
-
-
-**2.1.1 System Interfaces:**
-
-
-**2.1.2 User Interfaces:**
-
-
- **2.1.3 Hardware Interfaces:** 
-
-
-**2.1.4 Software Interfaces:** 
-
-
-**2.1.5 Communication Interfaces:**
-
-
-**2.1.6 Memory:**
-
-
-**2.1.7 Operations:**
-
-
-  ### **2.2 Product Functions**
+ ### **2.2 Product Functions**
 * Sign-up: People who want to use this application, have to give informations to agree to become involved. These informations are name, surname,  e-mail, password, date of birth and skin colour.
 
 *  Sign In: After user completes his/her registration to system, they can enter by e-mail and password.
 
 *  Sign Out: If a user wants to sign out from system. They can do this operation by clicking the sign out button.
 
-  ### **2.3 Constraints**
+ ### 2.3 Constraints
+Appdermis mobile application has some constraints such as reliability, safety and security. Wrong risk analyze due to wrong taking photo is an important constraint for Appdermis Mobile Application. In addition to this, since the user information is stored in a database and this database can be hacked and user information will be no longer private to the user. So this is an important constraints for security.
 
+### 2.4 Assumptions and Dependencies
+During the use of the application, user add or take a picture with obeying the rules. The mobile application with the android operating system correctly analyzes the skin cancer according to the picture and sends it to the application. The mobile application algorithm works correctly and displays rate of skin cancer risk's.
 
-  ### **2.4 Assumptions and Dependencies**
 
 
 ## 3. SPECIFIC REQUIREMENTS
