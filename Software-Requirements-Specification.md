@@ -107,16 +107,40 @@ The rest of this document contains two chapters. The second chapter, the Overall
 **3.2.4 Edit Profile**
   
 
-**3.2.5 Took Picture of Lesion**
+**3.2.5 Took Photo of Lesion**
+
+| **Use Case Name** | **Took Photo of Lesion Case**| 
+| --- | --- |
+|Trigger|User took a picture of lesion with camera. |
+|Precondition|The user has accessed the camera with main screen.|
+|Basic Path|1. User clicks button and camera opens. 2.The user takes a photo of suspicious lesions. 3.Photo is saved in the album. 4. System calculates the cancer risk of the lesion.|
+|Post Condition|The database is updated and rate of risk is shown. |
+|Other| None. |
 
 
-**3.2.6 Add Picture to Album**
+**3.2.6 Add Photo to Album**
 
+| **Use Case Name** | **Add Photo to Album**| 
+| --- | --- |
+|Trigger| User assesses with camera. |
+|Precondition|User has took picture of lesion with camera.|
+|Basic Path|1. User clicks button and camera opens. 2.The user takes a photo of suspicious lesions. 3.Photo is saved in the album. 4. System calculates the cancer risk of the lesion.|
+|Post Condition|The database is updated and photo is added album part. |
+|Other| None. |
 
 **3.2.7 Analyze Lesions**
 
 
 **3.2.8 Check For Results**
+
+
+| **Use Case Name** | **Check For Results**| 
+| --- | --- |
+|Trigger|  |
+|Precondition||
+|Basic Path||
+|Post Condition||
+|Other| None. |
 
 
   ### **3.3 Non-Functional Requirements**
