@@ -34,8 +34,6 @@ explanation of the requirements for the “AppDermis” app. It will define the 
 
    **1.5 Overview of the Document** 
 
-The rest of this document contains two chapters and appendixes. The second one Overall Description section, of this document gives an overview of the functionality of the application.Also, the chapter also refers the system limitaions and assumptions about the application.The third chapter, Requirements Specification section, of this document is written mainly for the developers and explaines in technical expressions the details of the functionality of the application.
-
 ### 2. OVERALL DESCRIPTION 
 
   **2.1 Product Perspective**
