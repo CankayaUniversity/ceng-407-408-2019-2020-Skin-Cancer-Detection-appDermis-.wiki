@@ -64,6 +64,7 @@ Stable Internet Connection
 *  Sign In: After user completes his/her registration to system, they can enter by e-mail and password.
 
 *  Sign Out: If a user wants to sign out from system. They can do this operation by clicking the sign out button.
+* Took Photo of Lesion: User clicks camera button and takes a photo of suspicious lesions. Photo analyzed for skin cancer risk and saved in the album.
 
  ### 2.3 Constraints
 Appdermis mobile application has some constraints such as reliability, safety and security. Wrong risk analyze due to wrong taking photo is an important constraint for Appdermis Mobile Application. In addition to this, since the user information is stored in a database and this database can be hacked and user information will be no longer private to the user. So this is an important constraints for security.
