@@ -85,6 +85,16 @@ The rest of this document contains two chapters. The second chapter, the Overall
 
 **3.2.2 Sign In**
  
+| **Use Case Name** | **Sign In Use Case**| 
+| --- | --- |
+|Trigger|User assesses the application with sign in button. |
+|Precondition|User has signed up system.|
+|Basic Path|1. User enters email and password to login to the system. 2. If the password is valid for the user email, user enters the system. Otherwise user should re-login.|
+|Post Condition|After a successful login operation user is directed to the Main Menu.|
+|Other| None. |
+
+
+
 
 **3.2.3 Sign Out**
 
