@@ -11,7 +11,8 @@ explanation of the requirements for the “AppDermis” app. It will define the 
 
    This app will provide help for a people who have suspicious of melanoma. AppDermis intends to give a struggle towards one of the most mortal illness, skin cancer. The application will scan the lesion and tell if the situation is in risky or not. Nevertheless , users can create their own records in the application thus, it will notify the difference among the current and the previous situation of mole, it will make comparisons. The app classes each photo as either high or low risk. However, AppDermis is not a diagnostic tool and shall not be taken as the final judgment, as pointed out by the disclaimer at the end of every skin spot evaluation.
 
-Whole system information is maintained in a database, which is located on a cloud.The application also has the capability of representing both old rates of melanoma risk and detailed information about the photos.
+   Furthermore, the app needs Internet connection for fetch and display results. Whole system information is maintained in a database, which is located on a cloud.The application also has the detailed information about the what is melanoma. 
+ 
 
    **1.3 Glossary**
 
