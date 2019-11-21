@@ -48,6 +48,16 @@ Whole system information is maintained in a database, which is located on a clou
   ### **3.1 Interface Requirements**
 
   ### **3.2 Functional Requirements**
+**3.2.1 Sign Up**
+**3.2.2 Sign In**
+**3.2.3 Sign Out**
+**3.2.4 Edit Profile**
+**3.2.5 Took Picture of Lesion**
+**3.2.6 Add Picture to Album**
+**3.2.7 Analyze Lesions**
+**3.2.8 Check For Results**
+
+  ### **3.3 Non-Functional Requirements**
 
 
   
