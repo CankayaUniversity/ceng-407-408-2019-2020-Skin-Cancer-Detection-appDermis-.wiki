@@ -23,10 +23,14 @@ explanation of the requirements for the “AppDermis” app. It will define the 
 |Application|A mobile application, most commonly referred to as an app, is a type of application software designed to run on a mobile device, such as a smartphone or tablet computer.[1]|
 |Software Requirements Specification|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate. Of an example, this document.|
 |Stakeholder|Any person with an interest for the project. |
-| --- | --- |
+|GLCM|The Gray Level Co-occurrence Matrix(GLCM) and associated texture feature calculations are image analysis techniques. Given an image composed of pixels each with an intensity (a specific gray level), the GLCM is a tabulation of how often different combinations of gray levels co-occur in an image or image section.[2]|
     
 
    **1.4 References**
+
+   **[1]** IEEE. “IEEE Std 830- 19 98 IEEE Recommended Practice for Software Requirements Specifications”. IEEE Computer Society. October 20, 1998.
+
+   **[2]** P. Mohanaiah*, P. Sathyanarayana**, L. GuruKumar “Image Texture Feature Extraction Using GLCM Approach”, 2013 
 
    **1.5 Overview of the Document** 
 
