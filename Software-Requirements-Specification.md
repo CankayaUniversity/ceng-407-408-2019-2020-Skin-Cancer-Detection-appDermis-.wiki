@@ -22,47 +22,22 @@ Whole system information is maintained in a database, which is located on a clou
 ### 2. OVERALL DESCRIPTION 
 
   **2.1 Product Perspective**
+    * 2.1.1 System Interfaces:
+    * 2.1.2 User Interfaces:
+    * 2.1.3 Hardware Interfaces:
+    * 2.1.4 Software Interfaces:
+    * 2.1.5 Communication Interfaces:
+    * 2.1.6 Memory:
+    * 2.1.7 Operations:
+  **2.2 Product Functions**
+  **2.3 Constraints**
+  **2.4 Assumptions and Dependencies**
 
-  **2.1.1. Development Methodology**
+### 3. SPECIFIC REQUIREMENTS
 
-  **2.2 User Characteristic**
-
-### 3. REQUIREMENTS SPECIFICATION
-
-  **3.1 External Interface Requirements**
-
-  **3.1.1. User interfaces**
-
-  **3.1.2. Hardware interfaces**
-
-  **3.1.3. Software interfaces**
-
-  **3.1.4. Communications interfaces**
+  **3.1 Interface Requirements**
 
   **3.2 Functional Requirements**
 
-  **3.2.1. Profile Management Use Case**
 
-  **3.2.2. Options Menu Use Case for Setting**
-
-  **3.2.3. Training Mode Use Case**
-
-  **3.2.4. Battlefield Mode Use Case**
-
-  **3.3 Performance Requirement**
-
-  **3.4 Software System attributes**
-
-  **3.4.1. Portability**
-
-  **3.4.2. Performance**
-
-  **3.4.3. Usability**
-
-  **3.4.4. Adaptability**
-
-  **3.4.5. Scalability**
-
-  **3.5 Safety Requirement**
-
-### 4. REFERENCES 
+  
