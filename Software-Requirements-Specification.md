@@ -64,7 +64,9 @@ The rest of this document contains two chapters. The second chapter, the Overall
 
 
   ### **2.2 Product Functions**
- 
+ * Sign-up:People who want to use this application, have to give informations to agree to become involved. These informations are name, surname,  e-mail, password, date of birth and skin colour.
+
+
   ### **2.3 Constraints**
 
 
