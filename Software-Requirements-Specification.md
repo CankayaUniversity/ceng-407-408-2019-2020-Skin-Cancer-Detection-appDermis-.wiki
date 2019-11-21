@@ -93,10 +93,15 @@ The rest of this document contains two chapters. The second chapter, the Overall
 |Post Condition|After a successful login operation user is directed to the Main Menu.|
 |Other| None. |
 
-
-
-
 **3.2.3 Sign Out**
+
+| **Use Case Name** | **Sign Out Use Case**| 
+| --- | --- |
+|Trigger|User exits system with sign out button. |
+|Precondition|User has signed in system.|
+|Basic Path|1. User clicks sign out button and exits from the system.|
+|Post Condition|None.|
+|Other| None. |
 
 
 **3.2.4 Edit Profile**
