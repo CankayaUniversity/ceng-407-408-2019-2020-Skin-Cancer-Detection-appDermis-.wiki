@@ -1,76 +1,68 @@
 # Software Requirements Specification
 
-## 1. INTRODUCTION 
+### 1. INTRODUCTION 
 
-  ### **1.1 Purpose**
+  **1.1 Purpose**
 
    The main purpose of this document is to give a elaborate 
 explanation of the requirements for the “AppDermis” app. It will define the purpose and fulfil representation for the progress of system. It will additionally clarify system limitations, interfaces. This document is mainly designed to be proposed to the stakeholders and the developers of the system. 
 
-  ### **1.2 Scope of Project**
+  **1.2 Scope of Project**
 
-   This app will help the people who has suspicion about melanoma for  mole on their body. AppDermis intends to give a struggle towards one of the most mortal illness, skin cancer. The application will scan the lesion and tell if the situation is in risky. At the same time, users can create their own records in the application so, it will notify the difference among the current and the previous situation, it will make comparisons. It won’t make any diagnosis. The app classes each photo as either high or low risk.
+   This app will provide help for a people who have suspicious of melanoma. AppDermis intends to give a struggle towards one of the most mortal illness, skin cancer. The application will scan the lesion and tell if the situation is in risky or not. Nevertheless , users can create their own records in the application thus, it will notify the difference among the current and the previous situation of mole, it will make comparisons. The app classes each photo as either high or low risk. However, AppDermis is not a diagnostic tool and shall not be taken as the final judgment, as pointed out by the disclaimer at the end of every skin spot evaluation.
 
 Whole system information is maintained in a database, which is located on a cloud.The application also has the capability of representing both old rates of melanoma risk and detailed information about the photos.
 
-   ### **1.3 Glossary**
+   **1.3 Glossary**
 
-   ### **1.4 References**
+   **1.4 References**
 
-   ### **1.5 Overview of the Document** 
+   **1.5 Overview of the Document** 
 
-## 2. OVERALL DESCRIPTION 
+### 2. OVERALL DESCRIPTION 
 
-### **2.1 Product Perspective**
+  **2.1 Product Perspective**
 
-**2.1.1 System Interfaces:**
+  **2.1.1. Development Methodology**
 
-**2.1.2 User Interfaces:**
+  **2.2 User Characteristic**
 
- **2.1.3 Hardware Interfaces:** 
+### 3. REQUIREMENTS SPECIFICATION
 
-**2.1.4 Software Interfaces:** 
+  **3.1 External Interface Requirements**
 
-**2.1.5 Communication Interfaces:**
+  **3.1.1. User interfaces**
 
-**2.1.6 Memory:**
+  **3.1.2. Hardware interfaces**
 
-**2.1.7 Operations:**
+  **3.1.3. Software interfaces**
 
-  ### **2.2 Product Functions**
+  **3.1.4. Communications interfaces**
 
-  ### **2.3 Constraints**
+  **3.2 Functional Requirements**
 
-  ### **2.4 Assumptions and Dependencies**
+  **3.2.1. Profile Management Use Case**
 
-## 3. SPECIFIC REQUIREMENTS
+  **3.2.2. Options Menu Use Case for Setting**
 
-  ### **3.1 Interface Requirements**
+  **3.2.3. Training Mode Use Case**
 
-  ### **3.2 Functional Requirements**
+  **3.2.4. Battlefield Mode Use Case**
 
-**3.2.1 Sign Up**
+  **3.3 Performance Requirement**
 
-**3.2.2 Sign In**
+  **3.4 Software System attributes**
 
-**3.2.3 Sign Out**
+  **3.4.1. Portability**
 
-**3.2.4 Edit Profile**
+  **3.4.2. Performance**
 
-**3.2.5 Took Picture of Lesion**
+  **3.4.3. Usability**
 
-**3.2.6 Add Picture to Album**
+  **3.4.4. Adaptability**
 
-**3.2.7 Analyze Lesions**
+  **3.4.5. Scalability**
 
-**3.2.8 Check For Results**
+  **3.5 Safety Requirement**
 
-  ### **3.3 Non-Functional Requirements**
-
-**3.3.1 Performance Requirements**
-
-**3.3.2 Design Constraints**
-
-
-
-  
+### 4. REFERENCES 
