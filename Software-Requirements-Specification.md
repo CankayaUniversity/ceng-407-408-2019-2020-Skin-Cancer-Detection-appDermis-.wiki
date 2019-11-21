@@ -15,12 +15,16 @@ explanation of the requirements for the “AppDermis” app. It will define the 
  
 
    **1.3 Glossary**
-
-         | Term | Definition |
-         | Software Requirements Specification |  |
-         | `git status` | List all *new or modified* files |
-         | `git diff` | Show file differences that **haven't been** staged |
-
+  
+| **Term** | **Definition**| 
+| --- | --- |
+|User|Someone who interacts with the mobile phone application.|
+|Database|Collection of all the information monitored for this application.|
+|Application|A mobile application, most commonly referred to as an app, is a type of application software designed to run on a mobile device, such as a smartphone or tablet computer.[1]|
+|Software Requirements Specification|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate. Of an example, this document.|
+|Stakeholder|Any person with an interest for the project. |
+| --- | --- |
+    
 
    **1.4 References**
 
