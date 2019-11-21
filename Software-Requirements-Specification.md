@@ -22,13 +22,13 @@ Whole system information is maintained in a database, which is located on a clou
 ### 2. OVERALL DESCRIPTION 
 
   **2.1 Product Perspective**
-    * * 2.1.1 System Interfaces:
-    * 2.1.2 User Interfaces:
-    * 2.1.3 Hardware Interfaces:
-    * 2.1.4 Software Interfaces:
-    * 2.1.5 Communication Interfaces:
-    * 2.1.6 Memory:
-    * 2.1.7 Operations:
+  ** 2.1.1 System Interfaces:**
+    ** 2.1.2 User Interfaces:**
+    ** 2.1.3 Hardware Interfaces:**
+    ** 2.1.4 Software Interfaces:**
+    ** 2.1.5 Communication Interfaces:**
+    **2.1.6 Memory:**
+    ** 2.1.7 Operations:**
   **2.2 Product Functions**
   **2.3 Constraints**
   **2.4 Assumptions and Dependencies**
