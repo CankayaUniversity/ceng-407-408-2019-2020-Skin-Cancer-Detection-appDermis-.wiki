@@ -85,7 +85,14 @@ During the use of the application, user add or take a picture with obeying the r
  
 
 **3.2.1 Sign Up**
-
+| **Use Case Name** | **Sign Up**| 
+| --- | --- |
+|Trigger|User enters the application and pushes the sign up button.  |
+|Precondition|No preconditions|
+|Basic Path|1.User enters the application. 2. User pushes the sign up button. 3. User enters his/her informations. 4. User saves the informations. |
+|Post Condition|No post conditions.|
+|Alternative Path|1. The user enters an invalid email form or leaves a blank space in form. 2. The application gives an error.|
+|Other| None. |
 
 **3.2.2 Sign In**
  
