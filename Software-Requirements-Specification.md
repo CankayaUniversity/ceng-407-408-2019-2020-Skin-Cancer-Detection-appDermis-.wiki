@@ -59,13 +59,15 @@ Stable Internet Connection
 ### 2.1.7 Operations:
 
  ### **2.2 Product Functions**
-* Sign-up: People who want to use this application, have to give informations to agree to become involved. These informations are name, surname,  e-mail, password, date of birth and skin colour.
+* Sign-up: People who want to use this application, have to give information to agree to become involved. These informations are name, surname,  e-mail, password, date of birth and skin color.
 
 *  Sign In: After user completes his/her registration to system, they can enter by e-mail and password.
 
 *  Sign Out: If a user wants to sign out from system. They can do this operation by clicking the sign out button.
 * Took Photo of Lesion: User clicks camera button and takes a photo of suspicious lesions. Photo analyzed for skin cancer risk and saved in the album.
-* Add Photo to Album: User clicks gallery button and add new photo from gallery for analyzing skin cancer risk.
+* Add Photo to Album: User clicks gallery button and add new photo from gallery for analyzing skin cancer risk. Every lesion has its own album to analyze and compare.
+* Edit Profile: User clicks his/her profile and can change the informations.
+* Analyze: User clicks the analyze tab. The user chooses an album to analyze the improvement of the lesion. Or the user can analyze the only one lesion.
 
 
 ![Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/master/Untitled%20sadasdDiagram.png)
