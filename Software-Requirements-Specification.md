@@ -110,24 +110,22 @@ During the use of the application, user add or take a picture with obeying the r
 
 **3.2.4 Edit Profile**
 
-|**Use Case Name**|**Edit Profile**|                   
+| **Use Case Name** | **Sign Out Use Case**| 
 | --- | --- |
-|**Use Case ID**|UC4|                      
-|**Actor**|User|                   
-|**Preconditions**|User must sign in to the system before trying to edit profile.|
-|**Postconditions**| No postconditions.|
-|**Precedence**|Not mandatory.|
-|**Normal Flow of Event**| User will sign in to the system. The user shall enter his/her profile. The user will change the profile info. The user will push the 'Edit Profile' button.|
-|**Alternative Flow**|No alternative flow.|  
+|Trigger|User exits system with sign out button. |
+|Precondition|User has signed in the system.|
+|Basic Path|1. User clicks sign out button and exits from the system.|
+|Post Condition|None.|
+|Other| None. |
 
 **3.2.5 Take Photo of Lesion**
 
-| **Use Case Name** | **Take Photo of Lesion Case**| 
+| **Use Case Name** | **Edit Profile**| 
 | --- | --- |
-|Trigger|User takes a picture of lesion with camera. |
-|Precondition|The user has accessed the camera with main screen.|
-|Basic Path|1. User clicks button and camera opens. 2. The user takes a photo of suspicious lesions. 3. Photo is saved in the album. 4. System calculates the cancer risk of the lesion.|
-|Post Condition|The database is updated and rate of risk is shown. |
+|Trigger|User enters the profile tab.|
+|Precondition|User must sign in before trying to edit his/her profile.|
+|Basic Path|1. User will sign in to the system. 2. User shall enter his/her profile. 3.User will change the profile info. 4. User will enter 'Edit Profile' button.|
+|Post Condition|No post conditions.|
 |Other| None. |
 
 
