@@ -142,6 +142,14 @@ During the use of the application, user add or take a picture with obeying the r
 
 **3.2.7 Analyze Lesions**
 
+| **Use Case Name** | **Analyze Lesions**|
+| --- | --- |
+|Trigger|User enters the analyze tab and selects an album to analyze or the moment user user takes the photo, analyzes the photo.|
+|Precondition| User must have an account and must sign in. If user wants to make a comparison, user must have previous photos of the lesion in the album or must take a photo to analyze.|
+|Basic Path|1.User sign in. 2. User enters analyze tab. 3. User choose an album to analyze. 4. User pushes the analyze button. 5.Analyze results will be saved to albums tab for each album. |
+|Alternative Path|1.User enters the camera. 2. User takes a photo. 3. User can analyze the photo at that moment.|
+|Post Condition|No post conditions. |
+|Other|None.  |
 
 **3.2.8 Check For Results**
 
