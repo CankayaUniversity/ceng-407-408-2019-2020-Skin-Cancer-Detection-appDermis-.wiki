@@ -111,13 +111,13 @@ During the use of the application, user add or take a picture with obeying the r
 **3.2.4 Edit Profile**
   
 
-**3.2.5 Took Photo of Lesion**
+**3.2.5 Take Photo of Lesion**
 
-| **Use Case Name** | **Took Photo of Lesion Case**| 
+| **Use Case Name** | **Take Photo of Lesion Case**| 
 | --- | --- |
-|Trigger|User took a picture of lesion with camera. |
+|Trigger|User takes a picture of lesion with camera. |
 |Precondition|The user has accessed the camera with main screen.|
-|Basic Path|1. User clicks button and camera opens. 2.The user takes a photo of suspicious lesions. 3.Photo is saved in the album. 4. System calculates the cancer risk of the lesion.|
+|Basic Path|1. User clicks button and camera opens. 2. The user takes a photo of suspicious lesions. 3. Photo is saved in the album. 4. System calculates the cancer risk of the lesion.|
 |Post Condition|The database is updated and rate of risk is shown. |
 |Other| None. |
 
@@ -127,7 +127,7 @@ During the use of the application, user add or take a picture with obeying the r
 | **Use Case Name** | **Add Photo to Album**| 
 | --- | --- |
 |Trigger| User assesses with camera. |
-|Precondition|User has took picture of lesion with camera.|
+|Precondition|User has taken picture of lesion with camera.|
 |Basic Path|1. User clicks button and camera opens. 2.The user takes a photo of suspicious lesions. 3.Photo is saved in the album. 4. System calculates the cancer risk of the lesion.|
 |Post Condition|The database is updated and photo is added album part. |
 |Other| None. |
