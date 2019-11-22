@@ -85,6 +85,7 @@ During the use of the application, user add or take a picture with obeying the r
  
 
 **3.2.1 Sign Up**
+
 | **Use Case Name** | **Sign Up**| 
 | --- | --- |
 |Trigger|User enters the application and pushes the sign up button.  |
