@@ -109,7 +109,15 @@ During the use of the application, user add or take a picture with obeying the r
 
 
 **3.2.4 Edit Profile**
-  
+| **Use Case Name** | **Edit Profile**  |                   
+|----------------|-------------------------------|
+|**Use Case ID** |UC4  |                      
+|**Actor**         | User |                   
+|**Preconditions**        |User must sign in to the system before trying to edit profile.|
+|**Postconditions**        | No postconditions. |
+|**Precedence**| Not mandatory.|
+|**Normal Flow of Event**| User will sign in to the system. The user shall enter his/her profile. The user will change the profile info. The user will push the 'Edit Profile' button. |
+|**Alternative Flow**|No alternative flow.|  
 
 **3.2.5 Take Photo of Lesion**
 
