@@ -83,7 +83,7 @@ During the use of the application, user add or take a picture with obeying the r
 ## 3. SPECIFIC REQUIREMENTS
 
 
-  ### **3.1 Interface Requirements**
+  ### **3.1 External Interface Requirements**
  
 
   ### **3.2 Functional Requirements**
@@ -117,7 +117,7 @@ During the use of the application, user add or take a picture with obeying the r
 |Trigger|User exits system with sign out button. |
 |Precondition|User has signed in the system.|
 |Basic Path|1. User clicks sign out button and exits from the system.|
-|Post Condition|None.|
+|Post Condition|No post conditions.|
 |Other| None. |
 
 
@@ -138,7 +138,7 @@ During the use of the application, user add or take a picture with obeying the r
 |Trigger|User takes a picture of lesion with camera. |
 |Precondition|The user has accessed the camera with main screen.|
 |Basic Path|1. User clicks button and camera opens. 2.The user takes a photo of suspicious lesions. 3.Photo is saved in the album. 4. System calculates the cancer risk of the lesion.|
-|Post Condition|The database is updated and rate of risk is shown. |
+|Post Condition|The database is updated and rate of risk is showed. |
 |Other| None. |
 
 
@@ -159,7 +159,7 @@ During the use of the application, user add or take a picture with obeying the r
 | --- | --- |
 |Trigger|User enters the analyze tab and selects an album to analyze or the moment user user takes the photo, analyzes the photo.|
 |Precondition| User must have an account and must sign in. If user wants to make a comparison, user must have previous photos of the lesion in the album or must take a photo to analyze.|
-|Basic Path|1.User sign in. 2. User enters analyze tab. 3. User choose an album to analyze. 4. User pushes the analyze button. 5.Analyze results will be saved to albums tab for each album. |
+|Basic Path|1.User sign in. 2. User enters analyze tab. 3. User chooses an album to analyze. 4. User pushes the analyze button. 5.Analyze results will be saved to albums tab for each album. |
 |Alternative Path|1.User enters the camera. 2. User takes a photo. 3. User can analyze the photo at that moment.|
 |Post Condition|No post conditions. |
 |Other|None.  |
@@ -169,10 +169,10 @@ During the use of the application, user add or take a picture with obeying the r
 
 | **Use Case Name** | **Check For Results**| 
 | --- | --- |
-|Trigger|  |
-|Precondition||
-|Basic Path||
-|Post Condition||
+|Trigger| User enters the check for results tab.|
+|Precondition| The user must have more than one results of photos. |
+|Basic Path| 1. User selects check for results tab. 2. The system compares other results. 3. The result is showed on screen.|
+|Post Condition| No post condition.|
 |Other| None. |
 
 
