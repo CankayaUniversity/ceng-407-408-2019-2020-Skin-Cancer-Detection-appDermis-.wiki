@@ -44,7 +44,7 @@ Appdermis project is a mobile application aimed at early detection of skin cance
 ### 2.1.2 User Interfaces:
 This mobile application is developed for everyone who want use. Users can download  mobile application from mobile application store. After downloading the mobile application, users should be register to the system. After login to the mobile application, the main menu appears. The main menu is divided into sub-parts such as adding a new mole picture, adding mole picture from the gallery, updating personal information.
 ### 2.1.3 Hardware Interfaces:
-No hardware interfaces needed to run this software
+The application will work on mobile devices.
 ### 2.1.4 Software Interfaces:
 The application will work on Android, hence there will be no need another software interfaces.
 ### 2.1.5 Communication Interfaces:
