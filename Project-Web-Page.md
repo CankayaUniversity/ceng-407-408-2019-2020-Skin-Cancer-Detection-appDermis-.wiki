@@ -1,1 +1,1 @@
-[Link](https://mervetalakaci.github.io/app-Dermis/)
+[appDermis Web Page](https://mervetalakaci.github.io/app-Dermis/)
