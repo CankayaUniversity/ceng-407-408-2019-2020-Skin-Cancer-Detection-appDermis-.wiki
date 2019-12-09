@@ -13,7 +13,7 @@
 # 3. Conceptual model for software design descriptions 
 
 ## 3.1 Software design in context
-##3.2 Software design descriptions within the life cycle
+## 3.2 Software design descriptions within the life cycle
 
 
 # 4. Design description information content
