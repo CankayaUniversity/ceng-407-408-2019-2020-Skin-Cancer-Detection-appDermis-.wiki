@@ -14,7 +14,7 @@ This software design document  provides the details of how the AppDermis softwar
 # 2. Definitions
 
 # 3. Conceptual model for software design descriptions 
-In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used. We planned to use multi-layered system architecture. Thus we will increase to project implementation and portability.
+In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used.
 
 ## 3.1 Software design in context
 ## 3.2 Software design descriptions within the life cycle
