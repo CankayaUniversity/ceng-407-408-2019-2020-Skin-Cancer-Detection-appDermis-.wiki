@@ -51,6 +51,9 @@ In this chapter, the viewpoints of the appDermis is explained in detail. UML dia
 
 ### 5.2.1 Design Concerns
   
+The main service category releated to system which is User. Users
+are people who will use the application.
+
 ### 5.2.2 Design Elements
 
 * **5.2.2.1 Sign in**
