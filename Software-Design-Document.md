@@ -32,9 +32,7 @@
 
 ## 5.1 Introduction 
 
-    In this chapter, the viewpoints of the appDermis is explained in detail. UML diagrams will be used (Use case Diagrams, Class Diagrams, Sequence Diagrams, State Diagrams etc.). There is 13 viewpoints for our projects. 
-main design viewpoint in detail.
-
+In this chapter, the viewpoints of the appDermis is explained in detail. UML diagrams will be used (Use case Diagrams, Class Diagrams, Sequence Diagrams, State Diagrams etc.). There is 13 viewpoints for our projects.
 * Context viewpoint
 * Composition viewpoint
 * Logical viewpoint
