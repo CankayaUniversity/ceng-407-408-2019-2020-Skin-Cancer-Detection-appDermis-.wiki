@@ -133,6 +133,18 @@ are people who will use the application.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/checkResults.png?raw=true)
 
+| **Use Case Number** | **8**|
+| --- | --- |
+| **Use Case** |Check For Results |
+| **Summary** | User can check for analyze results. |
+| **Actor** | User |
+| **Trigger** | User enters the check for results tab and enters the check for results button. |
+| **Primary Scenario** | User enters the check for results tab. Results will be showed in 2 different ways. User can check for album results to see the development of a lesion or check for only one photo results. Also user can see the history of album. |
+| **Alternative Scenario** |No alternative scenarios.  |
+| **Exceptional Scenario** |If no analysis done before,user can not check for any result.|
+| **Pre-Conditions** | Analyze |
+| **Post-Conditions** | No post conditions.  |
+| **Assumptions** | User analyzed at least 1 photo to check for results. |
 
 
 ## 5.3 Composition viewpoint
