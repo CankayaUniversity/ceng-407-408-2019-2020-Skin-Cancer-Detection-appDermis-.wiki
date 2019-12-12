@@ -55,11 +55,20 @@ In this chapter, the viewpoints of the appDermis is explained in detail. UML dia
 
 * **5.2.2.1 Sign in**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/signIn.png?raw=true)
+
 * **5.2.2.2 Sign up**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/signUp.png?raw=true)
+
 
 * **5.2.2.3 Logout**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/logout.png?raw=true)
+
 * **5.2.2.4 Edit Profile**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/editprofile.png?raw=true)
 
 | **Use Case Number** | **4**|
 | --- | --- |
@@ -76,6 +85,8 @@ In this chapter, the viewpoints of the appDermis is explained in detail. UML dia
 
 * **5.2.2.5 Take Photo of Lesion**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/takephoto.png?raw=true)
+
 | **Use Case Number** | **5**|
 | --- | --- |
 | **Use Case** | Take Photo of Lesion |
@@ -91,7 +102,13 @@ In this chapter, the viewpoints of the appDermis is explained in detail. UML dia
 
 * **5.2.2.6 Add Photo to Album**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/addPhotoToAlbum.png?raw=true)
+
 * **5.2.2.7 Analyze Lesions**
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/analyze.png?raw=true)
+
 
 | **Use Case Number** | **7**|
 | --- | --- |
@@ -109,6 +126,7 @@ In this chapter, the viewpoints of the appDermis is explained in detail. UML dia
 
 * **5.2.2.8 Check For Results**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/checkResults.png?raw=true)
 
 
 
