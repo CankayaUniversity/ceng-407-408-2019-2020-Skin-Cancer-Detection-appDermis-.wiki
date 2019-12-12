@@ -62,14 +62,55 @@ are people who will use the application.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/signIn.png?raw=true)
 
+| **Use Case Number** | **1**|
+| --- | --- |
+| **Use Case** |Sign In |
+| **Summary** | User can sign in to the application. |
+| **Actor** | User |
+| **Trigger** | Sign In Button |
+| **Primary Scenario** | User will enter the appplication. If user didn't sign in before, opening page will be SignIn page. After entering email and password, user will be redirected to profile page.|
+| **Alternative Scenario** |No alternative scenarios. |
+| **Exceptional Scenario** | Wrong e-mail and password combination or wrong e-mail format. |
+| **Pre-Conditions** | User must register before trying to signing in to the system. |
+| **Post-Conditions** |User will be redirected to her/his profile. User can use every function of the system after signing in.  |
+| **Assumptions** | User must be connected to the internet.  |
+
 * **5.2.2.2 Sign up**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/signUp.png?raw=true)
 
 
+| **Use Case Number** | **2**|
+| --- | --- |
+| **Use Case** |Sign Up |
+| **Summary** | User can sign up to the application |
+| **Actor** | User |
+| **Trigger** | Sign Up Button |
+| **Primary Scenario** | User will enter the application. In the sign in page there will be a button for sign up page. After filling his/her information, user can sign up if he/she didn't sign up before.   |
+| **Alternative Scenario** | No alternative scenarios.  |
+| **Exceptional Scenario** | Email address is already taken or password dosen't meet the standards. |
+| **Pre-Conditions** | No pre-conditions.  |
+| **Post-Conditions** | User can sign in to the application.  |
+| **Assumptions** | Valid e-mail address. |
+
+
 * **5.2.2.3 Logout**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/logout.png?raw=true)
+
+
+| **Use Case Number** | **3**|
+| --- | --- |
+| **Use Case** |Logout |
+| **Summary** | User can logout from the application.  |
+| **Actor** | User |
+| **Trigger** | Logout button in the Profile. |
+| **Primary Scenario** | After signing in, user can log out from her/his profile.  |
+| **Alternative Scenario** | No alternative scenarios.  |
+| **Exceptional Scenario** | No exceptional scenarios. |
+| **Pre-Conditions** | User must sign in to the system.  |
+| **Post-Conditions** | User will be redirected to Sign In page. |
+| **Assumptions** | User has sign in to the system.  |
 
 * **5.2.2.4 Edit Profile**
 
@@ -108,6 +149,21 @@ are people who will use the application.
 * **5.2.2.6 Add Photo to Album**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/addPhotoToAlbum.png?raw=true)
+
+
+| **Use Case Number** | **6**|
+| --- | --- |
+| **Use Case** |Add Photo To Album |
+| **Summary** | Every lesion has its own album. User can photos to album.  |
+| **Actor** | User |
+| **Trigger** | Add To The Album button appears when a new photo is taken.  |
+| **Primary Scenario** | User signs in to the application. Every lesion has its own album. After taking a new photo, user can add photo to its album.|
+| **Alternative Scenario** |No alternative scenarios. |
+| **Exceptional Scenario** |No albums was created before for that lesion. In this case application will create a new album. |
+| **Pre-Conditions** | User must take the photo of the lesion. There must be an album to save the photo.|
+| **Post-Conditions** | User will be redirected to the camera.  |
+| **Assumptions** | User added right photo to right album.  |
+
 
 * **5.2.2.7 Analyze Lesions**
 
