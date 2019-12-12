@@ -3,6 +3,9 @@
 
 # 1. Overview 
 
+This document ensures the software design descriptions for the purpose of AppDermis application project. This document is prepared according to the “IEEE Standard for Information Technology – Systems Design – Software Design Descriptions – IEEE 1016 –2009”.
+This software design document  provides the details of how the AppDermis software should have been done. The further particulars are offered by using graphical notations such as viewpoints, use case models, sequence diagrams, class diagrams, object behavior models and alternative supporting design knowledges.
+
 ## 1.1 Scope 
 ## 1.2 Purpose 
 ## 1.3 Intended audience
