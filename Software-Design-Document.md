@@ -146,6 +146,24 @@ are people who will use the application.
 | **Post-Conditions** | No post conditions.  |
 | **Assumptions** | User analyzed at least 1 photo to check for results. |
 
+* **5.2.2.9 Create Album For Each Lesion**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/createAlbum.png?raw=true)
+
+
+| **Use Case Number** | **9**|
+| --- | --- |
+| **Use Case** |Create Album For Each Lesion |
+| **Summary** | User must create an album for each lesion to see the development of that lesion. |
+| **Actor** | User |
+| **Trigger** | Create an album button at the Albums tab. |
+| **Primary Scenario** | User enters the Albums tab. Pushes the Create an Album button. |
+| **Alternative Scenario** | User can create a new album for a new photo after taking the photo if there is no album created for that lesion.  |
+| **Exceptional Scenario** | No exceptional scenarios. |
+| **Pre-Conditions** | User must login.  |
+| **Post-Conditions** | After creating the album, user can add photos to the album. |
+| **Assumptions** | Individual albums created for same lesion's photos.  |
+
 
 ## 5.3 Composition viewpoint
 ## 5.4 Logical viewpoint
