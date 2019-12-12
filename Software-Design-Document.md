@@ -17,6 +17,8 @@ This software design document  provides the details of how the AppDermis softwar
 In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used.
 
 ## 3.1 Software design in context
+
+We planned to use object oriented approach and multi-layered system architecture. Thus we will increase to project implementation, adaptability and portability. Layers will help modularity, security and adaptability of the software. Using object oriented design and multi­layered architecture will be improve portability and integrality between components
 ## 3.2 Software design descriptions within the life cycle
 
 
