@@ -56,6 +56,8 @@ are people who will use the application.
 
 ### 5.2.2 Design Elements
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/designelements.jpg?raw=true)
+
 * **5.2.2.1 Sign in**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/signIn.png?raw=true)
