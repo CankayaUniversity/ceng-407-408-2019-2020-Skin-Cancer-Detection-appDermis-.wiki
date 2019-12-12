@@ -48,6 +48,70 @@ In this chapter, the viewpoints of the appDermis is explained in detail. UML dia
 
 
 ## 5.2 Context viewpoint
+
+### 5.2.1 Design Concerns
+  
+### 5.2.2 Design Elements
+
+* **5.2.2.1 Sign in**
+
+* **5.2.2.2 Sign up**
+
+* **5.2.2.3 Logout**
+
+* **5.2.2.4 Edit Profile**
+
+| **Use Case Number** | **4**|
+| --- | --- |
+| **Use Case** |Edit Profile |
+| **Summary** |  User can edit his/her informations.|
+| **Actor** | User |
+| **Trigger** | Edit button |
+| **Primary Scenario** | User must register then login to system. |
+| **Alternative Scenario** | None. |
+| **Exceptional Scenario** | 1. Not registered user. |
+| **Pre-Conditions** |  User must login to the system.|
+| **Post-Conditions** | User will edit the information. User Profile will be updated. |
+| **Asumptions** | User must be connected to the internet. |
+
+* **5.2.2.5 Take Photo of Lesion**
+
+| **Use Case Number** | **5**|
+| --- | --- |
+| **Use Case** | Take Photo of Lesion |
+| **Summary** |  User can take photo of suspicious lesion then see the risk range about lesion. | 
+| **Actor** | User |
+| **Trigger** | Camera button |
+| **Primary Scenario** | User must login to system. |
+| **Alternative Scenario** | None. |
+| **Exceptional Scenario** | 1. Not entered user. |
+| **Pre-Conditions** |  User must login to the system and push camera button. |
+| **Post-Conditions** | Photo is saved in the album then system calculates the cancer risk of the lesion. |
+| **Asumptions** | None |
+
+* **5.2.2.6 Add Photo to Album**
+
+* **5.2.2.7 Analyze Lesions**
+
+| **Use Case Number** | **7**|
+| --- | --- |
+| **Use Case** | Analyze Lesions |
+| **Summary** |  If user wants to make a comparison, user must have previous photos of the lesion in the album or must take a new photo to analyze. | 
+| **Actor** | User |
+| **Trigger** | Analyze button |
+| **Primary Scenario** | User must take photo or have previous photos. |
+| **Alternative Scenario** | User accesses the album then select a photo to analyze. |
+| **Exceptional Scenario** | None. |
+| **Pre-Conditions** | 1. Login is required. 2. User must access analyze lesion part by button. |
+| **Post-Conditions** | None. |
+| **Asumptions** | None. |
+
+
+* **5.2.2.8 Check For Results**
+
+
+
+
 ## 5.3 Composition viewpoint
 ## 5.4 Logical viewpoint
 ## 5.5 Dependency viewpoint 
