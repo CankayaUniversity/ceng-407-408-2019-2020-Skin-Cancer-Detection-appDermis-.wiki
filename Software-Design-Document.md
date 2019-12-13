@@ -35,7 +35,7 @@ In contradicton of the Software Requirements Specification (that is written for 
 |Use-case Diagrams|Illustrates the relationships between use cases|
 |UML|Standardized modeling language enabling developers to specify, visualize, construct and document artifacts of a software system|
 |Function|Identifies data elements that form part of the internal entity|
-|Application|An application, or application program, is a software program that runs on your computer|
+|Application|An application, or application program, is a software program that runs on your computer or phone|
 |IEEE|Institution of Electrical Engineers|
 
 # 3. Conceptual model for software design descriptions 
