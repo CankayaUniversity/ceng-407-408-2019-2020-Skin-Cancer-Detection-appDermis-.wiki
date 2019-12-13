@@ -318,6 +318,11 @@ There are four classes; user, photo, analyze and album and they are related to e
 
 ## 5.5 Dependency viewpoint 
 ## 5.6 Information viewpoint 
+
+In this section, data management of the application and data structure will be shown. ER diagram is used. Design entities in this diagram are our tables. There are data types, data items, and extra information about data in every table. Design relationships are displayed with connections. Connections between tables show us how these tables are related to each other (one to one or one to many).
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/Basic%20Database%20ER%20Diagram%20(Crow's%20Foot)%20-%20Basic%20Database%20ER%20Diagram%20(Crow's%20Foot).png)
+
 ## 5.7 Patterns use viewpoint 
 ## 5.8 Interface viewpoint
 ## 5.9 Structure viewpoint
