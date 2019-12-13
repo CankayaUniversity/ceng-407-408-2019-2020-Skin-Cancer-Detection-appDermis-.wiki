@@ -37,7 +37,7 @@ In contradicton of the Software Requirements Specification (that is written for 
 |Data|Identifies data elements that form part of the internal entity|
 |Function|Identifies data elements that form part of the internal entity|
 |UML|Standardized modeling language enabling developers to specify, visualize, construct and document artifacts of a software system|
-
+|IEEE|Institution of Electrical Engineers|
 
 # 3. Conceptual model for software design descriptions 
  In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used. We planned to use multi-layered system architecture. Thus it will be easier to implement the project and add possible future features.
