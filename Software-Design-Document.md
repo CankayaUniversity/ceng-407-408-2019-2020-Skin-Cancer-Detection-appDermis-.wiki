@@ -84,6 +84,7 @@ In contradicton of the Software Requirements Specification (that is written for 
 While designing the database of the system, tables are created according to both ER Diagram and class diagram, shown in Section 5, in order to synchronize the database and models.
 
 ## 4.9 Design languages
+ In this project, Unified Modeling Language (UML) is selected as a part of design viewpoint and it will be used for clarifying design viewpoints.
 
 # 5. Design viewpoints 
 
