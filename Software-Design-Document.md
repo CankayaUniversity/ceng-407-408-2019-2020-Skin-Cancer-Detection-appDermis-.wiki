@@ -30,13 +30,11 @@ In contradicton of the Software Requirements Specification (that is written for 
 |User|Someone who interacts with the mobile phone application|
 |Database|Collection of all the information monitored for this application|
 |SDD|Software Design Description|
-|ER Diagram|Entity Relationship Diagram|
-|Software Requirements Specification|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate. Of an example, this document|
+|SRS|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate. Of an example, this document|
 |Class Diagram|Describes the structure of a system|
 |Use-case Diagrams|Illustrates the relationships between use cases|
-|Data|Identifies data elements that form part of the internal entity|
-|Function|Identifies data elements that form part of the internal entity|
 |UML|Standardized modeling language enabling developers to specify, visualize, construct and document artifacts of a software system|
+|Function|Identifies data elements that form part of the internal entity|
 |IEEE|Institution of Electrical Engineers|
 
 # 3. Conceptual model for software design descriptions 
