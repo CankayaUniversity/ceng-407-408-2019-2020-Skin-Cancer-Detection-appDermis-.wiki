@@ -66,9 +66,9 @@ In contradicton of the Software Requirements Specification (that is written for 
 ## 4.5 Design viewpoints 
  There are three viewpoints that are used in this project which are context, composition and interaction viewpoints. These viewpoints are explained detailly with UML diagrams in section 5.
 
-● Context viewpoint defines the relationships, dependencies, and interactions between the system and its environment (the users, systems etc ).
-● Composition viewpoint describes the way the design subject is structured into constituent parts and establishes the roles of those parts.
-● Interaction viewpoint defines strategies for interaction among entities, regarding why, where, how, and at what level actions occur.
+*  Context viewpoint defines the relationships, dependencies, and interactions between the system and its environment (the users, systems etc ).
+*  Composition viewpoint describes the way the design subject is structured into constituent parts and establishes the roles of those parts.
+*  Interaction viewpoint defines strategies for interaction among entities, regarding why, where, how, and at what level actions occur.
 
 ## 4.6 Design elements
 ## 4.7 Design overlays 
