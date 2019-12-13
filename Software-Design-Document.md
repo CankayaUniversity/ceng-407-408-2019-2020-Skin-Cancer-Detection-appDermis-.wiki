@@ -61,6 +61,8 @@ In contradicton of the Software Requirements Specification (that is written for 
 *  New features will be adapted into AppDermis, so software must be proper for it.
 
 ## 4.4 Design views
+ In this SDD, for representing the diagrams of view, UML is used. Design views  are design rational, contextual, composition, interface, logical and interaction views. These design views a are explained in chapter 5.
+
 ## 4.5 Design viewpoints 
 ## 4.6 Design elements
 ## 4.7 Design overlays 
