@@ -271,6 +271,19 @@ are people who will use the application.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/deploymentDiag.png?raw=true)
 
 ## 5.4 Logical viewpoint
+
+### 5.4.1 Design Concerns
+
+In this part, enire classes and relations are identified. The main purpose is to explain appDermis system design. 
+
+**5.4.2 Design Elements**
+
+* 5.4.2.1 Class Relations
+
+There are four classes; user, photo, analyze and album and they are related to each other.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/classdiagram.jpg?raw=true)
+
 ## 5.5 Dependency viewpoint 
 ## 5.6 Information viewpoint 
 ## 5.7 Patterns use viewpoint 
