@@ -71,6 +71,8 @@ In contradicton of the Software Requirements Specification (that is written for 
 *  Interaction viewpoint defines strategies for interaction among entities, regarding why, where, how, and at what level actions occur.
 
 ## 4.6 Design elements
+ The main design elements are entities, attributes and some other member associated with communication and relations between modules and user of our project. These main design elements are defined inside the related viewpoints in detail in chapter 5.
+
 ## 4.7 Design overlays 
 ## 4.8 Design rationale
 ## 4.9 Design languages
