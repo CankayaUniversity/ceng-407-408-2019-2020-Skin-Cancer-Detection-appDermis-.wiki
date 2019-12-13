@@ -48,6 +48,8 @@ In contradicton of the Software Requirements Specification (that is written for 
  Software Design Description of the Appdermis gives information about how Appdermis will be designed and implemented. This section will include information about SDD identification, identified design stakeholders and design concerns, selected design viewpoints with their type definitions of its allowed design elements and design languages, design views, design overlays and design rationale.
 
 ## 4.2 SDD identification
+ This document is a first version of System Design Description for this project. This SDD report prepared based on created using Github. Draw.io and Github's markdown is used for drawing diagrams. In the first section an overview of SDD is given. Scope of the SDD report refers to the section 1.1, Purpose of the SDD report refers to section 1.2 and Intended Audience of this document refers to section 1.3. For design conceptual model for software design descriptions refer to the section 3. Lastly, for the design viewpoints including context, composition, logical, information, patterns use, interface, interaction, state dynamics and resource viewpoints refer to the section 5.
+
 ## 4.3 Design stakeholders and their concerns
 ## 4.4 Design views
 ## 4.5 Design viewpoints 
