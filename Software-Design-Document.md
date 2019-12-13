@@ -15,6 +15,12 @@ Software Design Document (SDD) is for a ground level system which will work as a
 The purpose of the Software Design Document is to supply a definition of the design of a system wholly enough to grant for software development to progress by an understanding of what is to be done and how it is expected to built. The Software Design Document ensures knowledge essential to supply definition of the details for the software and system to be built.
  
 ## 1.3 Intended audience
+
+In contradicton of the Software Requirements Specification (that is written for the purpose of client and user), most of this Software Design Description is written for engineers and designers or researchers who want to change and/or extend the existing reference implementation. In this way the Client is not going to be among the intended audience for this document, which is:
+* Team
+* Supervisor
+* Auditors and Reviewers
+
 ## 1.4 Conformance 
 
 # 2. Definitions
