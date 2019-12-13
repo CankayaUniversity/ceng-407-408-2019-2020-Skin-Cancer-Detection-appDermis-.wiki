@@ -336,7 +336,6 @@ There are four classes; user, photo, analyze and album and they are related to e
 
 ### 5.10.3 Example Languages
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/stateDiagram.jpg?raw=true)
 
 
 
