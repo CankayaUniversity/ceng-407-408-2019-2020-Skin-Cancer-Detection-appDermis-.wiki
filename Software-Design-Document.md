@@ -30,7 +30,7 @@ In contradicton of the Software Requirements Specification (that is written for 
 |User|Someone who interacts with the mobile phone application|
 |Database|Collection of all the information monitored for this application|
 |SDD|Software Design Description|
-|SRS|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate. Of an example, this document|
+|SRS|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate|
 |Class Diagram|Describes the structure of a system|
 |Use-case Diagrams|Illustrates the relationships between use cases|
 |UML|Standardized modeling language enabling developers to specify, visualize, construct and document artifacts of a software system|
