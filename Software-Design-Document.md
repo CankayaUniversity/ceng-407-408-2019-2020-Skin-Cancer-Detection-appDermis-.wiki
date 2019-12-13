@@ -7,18 +7,22 @@ This document ensures the software design descriptions for the purpose of AppDer
 This software design document  provides the details of how the AppDermis software should have been done. The further particulars are offered by using graphical notations such as viewpoints, use case models, sequence diagrams, class diagrams, object behavior models and alternative supporting design knowledges.
 
 ## 1.1 Scope 
-## 1.2 Purpose 
+
+
+
+
+## 1.2 Purpose
+
+The purpose of the Software Design Document is to supply a definition of the design of a system wholly enough to grant for software development to progress by an understanding of what is to be done and how it is expected to built. The Software Design Document ensures knowledge essential to supply definition of the details for the software and system to be built.
+ 
 ## 1.3 Intended audience
 ## 1.4 Conformance 
 
 # 2. Definitions
 
 # 3. Conceptual model for software design descriptions 
-In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used.
 
 ## 3.1 Software design in context
-
-We planned to use object oriented approach and multi-layered system architecture. Thus we will increase to project implementation, adaptability and portability. Layers will help modularity, security and adaptability of the software. Using object oriented design and multi­layered architecture will be improve portability and integrality between components
 ## 3.2 Software design descriptions within the life cycle
 
 
