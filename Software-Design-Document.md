@@ -25,6 +25,15 @@ In contradicton of the Software Requirements Specification (that is written for 
 
 # 2. Definitions
 
+| **Term** | **Definition**| 
+| --- | --- |
+|User|Someone who interacts with the mobile phone application.|
+|Database|Collection of all the information monitored for this application.|
+|SDD|Software Design Description.|
+|ER Diagram|Entity Relationship Diagram|
+|Software Requirements Specification|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate. Of an example, this document.|
+
+
 # 3. Conceptual model for software design descriptions 
  In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used. We planned to use multi-layered system architecture. Thus it will be easier to implement the project and add possible future features.
 
