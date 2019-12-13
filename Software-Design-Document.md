@@ -329,6 +329,19 @@ There are four classes; user, photo, analyze and album and they are related to e
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/sequence.jpg?raw=true)
 
 ## 5.10 Interaction viewpoint
+
+### 5.10.1 Design Concern
+
+### 5.10.2 Design Elements
+
+### 5.10.3 Example Languages
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/stateDiagram.jpg?raw=true)
+
+
+
+
+
 ## 5.11 State dynamics viewpoint
 ## 5.12 Algorithm viewpoint
 ## 5.13 Resource viewpoint 
