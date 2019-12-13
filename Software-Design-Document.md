@@ -284,11 +284,27 @@ In this part, enire classes and relations are identified. The main purpose is to
 
 **5.4.2 Design Elements**
 
-* 5.4.2.1 Class Relations
+* **5.4.2.1 Class Relations**
 
 There are four classes; user, photo, analyze and album and they are related to each other.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/classdiagram.jpg?raw=true)
+
+
+**5.4.2.2 User Class**
+
+**5.4.2.3 Photo Class**
+
+**5.4.2.4 Analyze Class**
+
+**5.4.2.5 Album Class**
+
+| **Method Field** | **Definition**|
+| --- | --- |
+| **int albumid** | Album id of the album |
+| **int photoid** | Photo id of the photo |
+| **int resultid** | Result id of the result|
+
 
 ## 5.5 Dependency viewpoint 
 ## 5.6 Information viewpoint 
