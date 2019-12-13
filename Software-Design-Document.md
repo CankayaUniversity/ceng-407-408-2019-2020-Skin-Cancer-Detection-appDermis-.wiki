@@ -35,9 +35,9 @@ In contradicton of the Software Requirements Specification (that is written for 
  The key software life cycle product that drives this software design is the SRS we have prepared. The requirements in the SRS document (interface, functional, non­functional and logical database requirements)  specify the design of the project.
 
 # 4. Design description information content
+## 4.1 Introduction 
  Software Design Description of the Appdermis gives information about how Appdermis will be designed and implemented. This section will include information about SDD identification, identified design stakeholders and design concerns, selected design viewpoints with their type definitions of its allowed design elements and design languages, design views, design overlays and design rationale.
 
-## 4.1 Introduction 
 ## 4.2 SDD identification
 ## 4.3 Design stakeholders and their concerns
 ## 4.4 Design views
