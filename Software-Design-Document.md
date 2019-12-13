@@ -54,11 +54,11 @@ In contradicton of the Software Requirements Specification (that is written for 
 ## 4.3 Design stakeholders and their concerns
  In AppDermis, design stakeholders are the developer team of AppDermis and their advisors. Our design stakeholders are the people who know and understand software development and our stakeholders are the part of the development. Our stakeholders’ concerns are listed below:
 
- The implementation should be safe, secure, maintainability and open to future changes.
- The interface shall be easy to read and use.
- The desired results should be obtained from the developed system.
- Database should be simple and efficient.
- New features will be adapted into AppDermis, so software must be proper for it.
+*  The implementation should be safe, secure, maintainability and open to future changes.
+*  The interface shall be easy to read and use.
+*  The desired results should be obtained from the developed system.
+*  Database should be simple and efficient.
+*  New features will be adapted into AppDermis, so software must be proper for it.
 
 ## 4.4 Design views
 ## 4.5 Design viewpoints 
