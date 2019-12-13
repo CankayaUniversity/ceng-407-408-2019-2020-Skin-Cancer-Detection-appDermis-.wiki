@@ -321,6 +321,13 @@ There are four classes; user, photo, analyze and album and they are related to e
 ## 5.7 Patterns use viewpoint 
 ## 5.8 Interface viewpoint
 ## 5.9 Structure viewpoint
+
+### 5.9.1 Design Concerns
+
+* **Design Elements**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/sequence.jpg?raw=true)
+
 ## 5.10 Interaction viewpoint
 ## 5.11 State dynamics viewpoint
 ## 5.12 Algorithm viewpoint
