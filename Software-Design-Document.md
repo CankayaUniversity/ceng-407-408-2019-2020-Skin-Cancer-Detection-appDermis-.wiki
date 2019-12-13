@@ -23,7 +23,7 @@ The purpose of the Software Design Document is to supply a definition of the des
 
 ## 3.1 Software design in context
 ## 3.2 Software design descriptions within the life cycle
-
+The key software life cycle product that drives this software design is the SRS we have prepared. The requirements in the SRS document (interface, functional, non­functional and logical database requirements)  specify the design of the project.
 
 # 4. Design description information content
 
