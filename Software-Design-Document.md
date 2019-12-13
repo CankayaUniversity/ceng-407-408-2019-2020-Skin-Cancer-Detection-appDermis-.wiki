@@ -305,15 +305,29 @@ There are four classes; user, photo, analyze and album and they are related to e
 
 **5.4.2.3 Photo Class**
 
+
+
 **5.4.2.4 Analyze Class**
+
+| **Method/Field** | **Definition**|
+| --- | --- |
+| **int resultid** | Unique id for each result |
+| **float accuracy** | Accuracy of the results |
+| **int photoid** |Results are belong to this photo|
+| **string algorithmresults** |When the all machine learning algorithms run, results will be here.|
+| **string getAlgorithmResult()** |Returns the results.|
+| **float getAccuracy()** |Returns the accuracy.|
+
+
+
 
 **5.4.2.5 Album Class**
 
-| **Method Field** | **Definition**|
+| **Method/Field** | **Definition**|
 | --- | --- |
-| **int albumid** | Album id of the album |
-| **int photoid** | Photo id of the photo |
-| **int resultid** | Result id of the result|
+| **int albumid** | Unique id for each album |
+| **int photoid** | Photo id of the photo that belongs to this album|
+| **int resultid** | Result id of the result that belongs to this album|
 
 
 ## 5.5 Dependency viewpoint 
