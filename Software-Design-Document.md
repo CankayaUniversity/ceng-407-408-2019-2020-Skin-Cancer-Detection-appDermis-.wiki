@@ -79,6 +79,10 @@ In contradicton of the Software Requirements Specification (that is written for 
 
 ## 4.7 Design overlays 
 ## 4.8 Design rationale
+ The software  has to be designed in a way that future models and features can be added and current models can be changed and updated independently. The object oriented design helps to classify the objects of the software so that a new object can easily be added to design or an existing component can be easily deleted.
+ Developers of the system has to use comments in their code frequently, so that in the future other developers may understand code and the structure of the system. Also, while writing the code, function and variable names are intentionally chosen to specify what they do. Thus, their functionalities can be understood easily in future.
+While designing the database of the system, tables are created according to both ER Diagram and class diagram, shown in Section 5, in order to synchronize the database and models.
+
 ## 4.9 Design languages
 
 # 5. Design viewpoints 
