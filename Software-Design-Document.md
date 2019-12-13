@@ -8,8 +8,7 @@ This software design document  provides the details of how the AppDermis softwar
 
 ## 1.1 Scope 
 
-
-
+Software Design Document (SDD) is for a ground level system which will work as a evidence of notion for the usege of building a system the supplies a ground level of functionality to represent applicability for wide scale production usege. Software Design is centered on the ground level system and crucial sections of the system. For this certain Software Design Document, the center is placed on generation of the documents and changes of the documents. The system will be used in association by other pre-actual systems and will be formed usually of a document interplay appearance that abstracts document interactions and usage of the document objects.
 
 ## 1.2 Purpose
 
