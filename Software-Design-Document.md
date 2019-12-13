@@ -20,10 +20,13 @@ The purpose of the Software Design Document is to supply a definition of the des
 # 2. Definitions
 
 # 3. Conceptual model for software design descriptions 
+ In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used. We planned to use multi-layered system architecture. Thus it will be easier to implement the project and add possible future features.
 
 ## 3.1 Software design in context
+ We planned to use object oriented approach and multi-layered system architecture. Thus we will increase to project implementation, adaptability and portability. Layers will help modularity, security and adaptability of the software. Using object oriented design and multi­layered architecture will be improved portability and integrality between components
+
 ## 3.2 Software design descriptions within the life cycle
-The key software life cycle product that drives this software design is the SRS we have prepared. The requirements in the SRS document (interface, functional, non­functional and logical database requirements)  specify the design of the project.
+ The key software life cycle product that drives this software design is the SRS we have prepared. The requirements in the SRS document (interface, functional, non­functional and logical database requirements)  specify the design of the project.
 
 # 4. Design description information content
 
