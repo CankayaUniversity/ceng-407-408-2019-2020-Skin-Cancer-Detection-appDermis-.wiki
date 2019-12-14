@@ -303,9 +303,30 @@ There are four classes; user, photo, analyze and album and they are related to e
 
 **5.4.2.2 User Class**
 
+| **Method/Field** | **Definition**|
+| --- | --- |
+| **int userid** |Unique id for each user.|
+| **string name** |User's name.|
+| **string surname** |User's surname.|
+| **string email** |Email of the user.|
+| **string gender** |Gender of the user.|
+| **string skincolor** |User's skin color.|
+| **date birthdate** |Birthdate of the user.|
+| **string getNameSurname()** |Returns name and surname|
+| **string getSkinColor()** |Returns the skin color|
+| **string getGender()** |Returns the gender.|
+
 **5.4.2.3 Photo Class**
 
-
+| **Method/Field** | **Definition**|
+| --- | --- |
+| **int photoid** | Unique id for each photo|
+| **blob photo** | Photo of a lesion.|
+| **date datetime** |Date of the photo.|
+| **int userid** |Photo belongs to this user.|
+| **int albumid** |Photo belongs to this album.|
+| **blob getPhoto()** |Returns the photo.|
+| **date getDate()** |Returns the date for that photo.|
 
 **5.4.2.4 Analyze Class**
 
