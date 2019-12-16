@@ -282,6 +282,8 @@ are people who will use the application.
 
 ### 5.3.1 Design Concerns
 
+In this part, composition viewpoint will assist software process easily. There are three essential components in this software as you can see 5.3.2 Design Elements Part.  
+
 ### 5.3.2 Design Elements 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/deploymentDiag.png?raw=true)
@@ -290,13 +292,13 @@ are people who will use the application.
 
 ### 5.4.1 Design Concerns
 
-In this part, enire classes and relations are identified. The main purpose is to explain appDermis system design. 
+In this part, enire classes and relations are identified in detail. The main purpose is to explain appDermis system design.
 
 **5.4.2 Design Elements**
 
 * **5.4.2.1 Class Relations**
 
-There are four classes; user, photo, analyze and album and they are related to each other.
+There are four classes; user, photo, analyze and album and they are related to each other. The class diagram includes only essential classes, on the other hand there are trivial classes. However these classes are not shown because of clarity.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/classdiagram.jpg?raw=true)
 
@@ -352,6 +354,15 @@ There are four classes; user, photo, analyze and album and they are related to e
 
 
 ## 5.5 Dependency viewpoint 
+
+Dependency viewpoint explains dependencies and relationships between system design component. 
+
+### **5.5.1 Design Concerns**
+
+### **5.5.2 Design Concerns**
+
+### **5.5.3 Example Languages**
+
 ## 5.6 Information viewpoint 
 
 In this section, data management of the application and data structure will be shown. ER diagram is used. Design entities in this diagram are our tables. There are data types, data items, and extra information about data in every table. Design relationships are displayed with connections. Connections between tables show us how these tables are related to each other (one to one or one to many).
@@ -359,8 +370,10 @@ In this section, data management of the application and data structure will be s
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/Basic%20Database%20ER%20Diagram%20(Crow's%20Foot)%20-%20Basic%20Database%20ER%20Diagram%20(Crow's%20Foot).png)
 
 ## 5.7 Patterns use viewpoint 
+
 ## 5.8 Interface viewpoint
-## 5.9 Structure viewpoint
+
+## 5.9 Interaction viewpoint
 
 ### 5.9.1 Design Concerns
 
@@ -383,8 +396,14 @@ In this section, data management of the application and data structure will be s
 
 
 
-## 5.11 State dynamics viewpoint
-## 5.12 Algorithm viewpoint
-## 5.13 Resource viewpoint 
+
+## 5.11 Algorithm viewpoint
+
+Algorithm viewpoint is not available.
+
+## 5.12 Resource viewpoint 
+
+Resource viewpoint is not available.
+
 
 
