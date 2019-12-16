@@ -113,6 +113,8 @@ are people who will use the application.
 
 ### 5.2.2 Design Elements
 
+User and actions are design entities for application. As you can see, use case diagram is showed with whole functions.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/designelements.jpg?raw=true)
 
 * **5.2.2.1 Sign in**
@@ -282,17 +284,23 @@ are people who will use the application.
 
 ### 5.3.1 Design Concerns
 
-In this part, composition viewpoint will assist software process easily. There are three essential components in this software as you can see 5.3.2 Design Elements Part.  
+In this part, composition viewpoint will assist software process easily. There are three essential components in this software as you can see 5.3.2 Design Elements Part. 
 
 ### 5.3.2 Design Elements 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/deploymentDiag.png?raw=true)
 
+* Design Entities: The main components in system; database, application server and android application. 
+
+* Application Server: Establishing connection between application and database. 
+
+* Design Attributes will discuss next chapters. 
+
 ## 5.4 Logical viewpoint
 
 ### 5.4.1 Design Concerns
 
-In this part, enire classes and relations are identified in detail. The main purpose is to explain appDermis system design.
+In this part, enire classes and relations are identified in detail. The main purpose is to explain and clarify appDermis system design. Complete class diagram includes classes and their relations. Entire classes and methods/fields are explained.
 
 **5.4.2 Design Elements**
 
@@ -359,9 +367,16 @@ Dependency viewpoint explains dependencies and relationships between system desi
 
 ### **5.5.1 Design Concerns**
 
-### **5.5.2 Design Concerns**
+Defining dependencies of application and determining which subsystems are depends on other subsystems. It helps deciding the priorities in design entities.
+
+### **5.5.2 Design Elements**
+
+Design Entities: Application server, database server and the client.
+Design Relationships: Each entities are related each other, application server is between the database and client.
 
 ### **5.5.3 Example Languages**
+ 
+You can see the diagram in section 5.3.2.
 
 ## 5.6 Information viewpoint 
 
@@ -376,6 +391,8 @@ In this section, data management of the application and data structure will be s
 ## 5.9 Interaction viewpoint
 
 ### 5.9.1 Design Concerns
+
+Sequence Diagram is used to show communiation between objects.
 
 * **Design Elements**
 
