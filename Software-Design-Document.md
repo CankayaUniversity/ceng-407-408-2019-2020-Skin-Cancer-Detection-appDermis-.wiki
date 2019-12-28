@@ -378,9 +378,13 @@ Design Relationships: Each entities are related each other, application server i
  
 You can see the diagram in section 5.3.2.
 
-## 5.6 Information viewpoint 
+## 5.6 Information viewpoint
+
+### 5.6.1 Desing Concerns 
 
 In this section, data management of the application and data structure will be shown. ER diagram is used. Design entities in this diagram are our tables. There are data types, data items, and extra information about data in every table. Design relationships are displayed with connections. Connections between tables show us how these tables are related to each other (one to one or one to many).
+
+### 5.6.2 Desing Elements
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/Basic%20Database%20ER%20Diagram%20(Crow's%20Foot)%20-%20Basic%20Database%20ER%20Diagram%20(Crow's%20Foot).png)
 
@@ -449,7 +453,7 @@ This page contains information about all analyzed albums and lesions. Results wi
 
 Sequence Diagram is used to show communication between objects.
 
-* **Design Elements**
+### 5.9.2 Design Elements
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/sequence.jpg?raw=true)
 
