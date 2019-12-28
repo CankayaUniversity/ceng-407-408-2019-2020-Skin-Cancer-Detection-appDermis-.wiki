@@ -388,11 +388,66 @@ In this section, data management of the application and data structure will be s
 
 ## 5.8 Interface viewpoint
 
+### 5.8.1 Design Concerns
+
+This viewpoint shows users how to use appDermis application. Every interface of the application has its own prototype and description. This will be very helpful for users and developers.
+
+### 5.8.2 Design Elements
+
+#### 5.8.2.1 Welcome Page
+
+After downloading and entering the application, the user will see this tab first. This page will consists of information about the application. And for the users who want to use the application, there will be 2 options: Sign up and Sign in. It will be redirected to the next page, depending on the user's choice.
+
+![welcome page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/1.1-welcome.png) 
+
+#### 5.8.2.2 Sign Up Page
+
+In this page, the user can sign up to the system by entering some personal information. After signing up, the user can edit, change or add information to his/her profile page.
+
+![sign up page](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/2.1-sign%20up.png)
+
+#### 5.8.2.3 Sign In Page
+
+In this page, the user can enter the application by entering his/her information if she/he is already signed up.
+
+![sign in](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/3.1-sign%20in.png)
+
+#### 5.8.2.4 Profile 
+
+In this page, the user can see personal information, edit information or add more information to make our analysis better. Also, there will be an analysis history for the user's lesions. 
+
+![profile](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/6.1-profile.png)
+
+#### 5.8.2.5 Camera
+
+The user will take his/lesion photos in this page. The camera will be activated when the user wants to take a new lesion photo. After every photo is taken, the application will ask user which album to save it.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/5.1-camera.png)
+
+#### 5.8.2.6 Albums
+
+Every lesion will have a specific album. So we can check how much it has changed. And every album will store statistical information about the lesion. When you click the album, you will be able to see information and lesion photos.
+
+![albums](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/4.1-albums.png)
+
+#### 5.8.2.7 Analysis
+
+In this page, users can choose one of the albums or one of the lesion photos and analyze them. After clicking the analyze button, user will be redirected to the results page.
+
+![analysis](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/7.1-analyze%20and%20check%20for%20results.png)
+
+#### 5.8.2.8 Analysis
+
+This page contains information about all analyzed albums and lesions. Results will be showed in graphs, diagrams and also there will be a written explanation. If there is a risky situation, the application will notify the user for a doctor appointment.
+
+![results](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/8.1-results.png)
+
+
 ## 5.9 Interaction viewpoint
 
 ### 5.9.1 Design Concerns
 
-Sequence Diagram is used to show communiation between objects.
+Sequence Diagram is used to show communication between objects.
 
 * **Design Elements**
 
