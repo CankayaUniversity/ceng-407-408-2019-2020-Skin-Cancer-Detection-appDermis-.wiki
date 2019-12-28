@@ -178,9 +178,7 @@ During the use of the application, user add or take a picture with obeying the r
 
   ### **3.3 Non-Functional Requirements**
 
-**3.3.1 Performance Requirements**
-
-**3.3.2 Design Constraints**
+appDermis will be on a mobil application server with high speed Internet capability.  The speed of the user's connection will depend on the hardware. appDermis will run on the user's smart phone and android operating system. The only one user uses the system at a time so there is no scalability requirement. 
 
 
 
