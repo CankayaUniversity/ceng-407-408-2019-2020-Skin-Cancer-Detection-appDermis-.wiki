@@ -40,23 +40,22 @@ The rest of this document contains two chapters. The second chapter, the Overall
 
 ### 2.1 Product Perspective
 Appdermis project is a mobile application aimed at early detection of skin cancer.  Users can get information about skin cancer risk by taking a picture of their moles or adding pictures from the gallery.
-### 2.1.1 System Interfaces:
-### 2.1.2 User Interfaces:
+### 2.1.1 User Interfaces:
 This mobile application is developed for everyone who want use. Users can download  mobile application from mobile application store. After downloading the mobile application, users should be register to the system. After login to the mobile application, the main menu appears. The main menu is divided into sub-parts such as adding a new mole picture, adding mole picture from the gallery, updating personal information.
-### 2.1.3 Hardware Interfaces:
+### 2.1.2 Hardware Interfaces:
 The application will work on mobile devices.
-### 2.1.4 Software Interfaces:
+### 2.1.3 Software Interfaces:
 The application will work on Android, hence there will be no need another software interfaces.
-### 2.1.5 Communication Interfaces:
+### 2.1.4 Communication Interfaces:
 There is an internet connection is required to run this software.
-### 2.1.6 Memory:
+### 2.1.5 Memory:
 Our application's minimum system requirements:
 50 Mb or more memory
 1.4 GHz Cpu – Quad Core or above
 2 GB or more RAM
 Android 6.0 (Marshmallow) or above Operating System
 Stable Internet Connection
-### 2.1.7 Operations:
+
 
  ### **2.2 Product Functions**
 * Sign-up: People who want to use this application, have to give information to agree to become involved. These informations are name, surname,  e-mail, password, date of birth and skin color.
@@ -84,6 +83,21 @@ During the use of the application, user add or take a picture with obeying the r
 
 
   ### **3.1 External Interface Requirements**
+### 3.1.1 User Interfaces:
+This mobile application is developed for everyone who want use. Users can download  mobile application from mobile application store. After downloading the mobile application, users should be register to the system. After login to the mobile application, the main menu appears. The main menu is divided into sub-parts such as adding a new mole picture, adding mole picture from the gallery, updating personal information.
+### 3.1.2 Hardware Interfaces:
+The application will work on mobile devices.
+### 3.1.3 Software Interfaces:
+The application will work on Android, hence there will be no need another software interfaces.
+### 3.1.4 Communication Interfaces:
+There is an internet connection is required to run this software.
+### 3.1.5 Memory:
+Our application's minimum system requirements:
+50 Mb or more memory
+1.4 GHz Cpu – Quad Core or above
+2 GB or more RAM
+Android 6.0 (Marshmallow) or above Operating System
+Stable Internet Connection
  
 
   ### **3.2 Functional Requirements**
