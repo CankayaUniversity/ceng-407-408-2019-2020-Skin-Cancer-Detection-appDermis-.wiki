@@ -77,6 +77,9 @@ In contradicton of the Software Requirements Specification (that is written for 
  The main design elements are entities, attributes and some other member associated with communication and relations between modules and user of our project. These main design elements are defined inside the related viewpoints in detail in chapter 5.
 
 ## 4.7 Design overlays 
+
+The essential factors to explain design choices in appdermis is simplicity and sustainability. The features will add in the future so appDermis is designed with this vision. appDermis developers document process of development so new developers can understand and modify or add features easiliy.
+
 ## 4.8 Design rationale
  The software  has to be designed in a way that future models and features can be added and current models can be changed and updated independently. The object oriented design helps to classify the objects of the software so that a new object can easily be added to design or an existing component can be easily deleted.
  Developers of the system has to use comments in their code frequently, so that in the future other developers may understand code and the structure of the system. Also, while writing the code, function and variable names are intentionally chosen to specify what they do. Thus, their functionalities can be understood easily in future.
@@ -390,6 +393,8 @@ In this section, data management of the application and data structure will be s
 
 ## 5.7 Patterns use viewpoint 
 
+In appDermis server-client design pattern is used so the software reusable. The server-client design pattern is consisted two component client and server. The server listens to request from client and provide services.
+
 ## 5.8 Interface viewpoint
 
 ### 5.8.1 Design Concerns
@@ -461,7 +466,12 @@ Sequence Diagram is used to show communication between objects.
 
 ### 5.10.1 Design Concern
 
+The user starts the application, user is redirected sign up page. User can sign up if he/she has an account. When the user signs up the application, he/she can reach various feature of application.
+ 
 ### 5.10.2 Design Elements
+
+Design entities and design relationships are observed with the state transition diagram particularly in the section bellow. 
+
 
 ### 5.10.3 Example Languages
 
