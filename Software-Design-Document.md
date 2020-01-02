@@ -462,7 +462,7 @@ Sequence Diagram is used to show communication between objects.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/sequence.jpg?raw=true)
 
-## 5.10 Interaction viewpoint
+## 5.10 State Dynamics Viewpoint 
 
 ### 5.10.1 Design Concern
 
