@@ -67,9 +67,10 @@ Stable Internet Connection
 * Add Photo to Album: User clicks gallery button and add new photo from gallery for analyzing skin cancer risk. Every lesion has its own album to analyze and compare.
 * Edit Profile: User clicks his/her profile and can change the informations.
 * Analyze: User clicks the analyze tab. The user chooses an album to analyze the improvement of the lesion. Or the user can analyze the only one lesion.
+* Check For Results: User clicks the results tab. User chooses a result to see. Results will be displayed in graphs and diagrams.
 
 
-![Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/master/Untitled%20sadasdDiagram.png)
+![Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/SRSUseCaseDiagram.png)
 
  ### 2.3 Constraints
 Appdermis mobile application has some constraints such as reliability, safety and security. Wrong risk analyze due to wrong taking photo is an important constraint for Appdermis Mobile Application. In addition to this, since the user information is stored in a database and this database can be hacked and user information will be no longer private to the user. So this is an important constraints for security.
