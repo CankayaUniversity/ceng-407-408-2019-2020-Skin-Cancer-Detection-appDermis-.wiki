@@ -445,7 +445,7 @@ In this page, users can choose one of the albums or one of the lesion photos and
 
 ![analysis](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/7.1-analyze%20and%20check%20for%20results.png)
 
-#### 5.8.2.8 Analysis
+#### 5.8.2.8 Check For Results
 
 This page contains information about all analyzed albums and lesions. Results will be showed in graphs, diagrams and also there will be a written explanation. If there is a risky situation, the application will notify the user for a doctor appointment.
 
