@@ -14,8 +14,6 @@ easily share their images with a doctor. It won’t make any diagnosis. There ar
 
 ***
 
-[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/Ceng407AppDermisProjectReport.docx)
-
 [CENG407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/ceng407.pptx)
 ### Group Members
 * Deniz ÇINAR
