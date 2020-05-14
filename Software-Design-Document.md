@@ -3,8 +3,7 @@
 
 # 1. Overview 
 
-This document ensures the software design descriptions for the purpose of AppDermis application project. This document is prepared according to the “IEEE Standard for Information Technology – Systems Design – Software Design Descriptions – IEEE 1016 –2009”.
-This software design document  provides the details of how the AppDermis software should have been done. The further particulars are offered by using graphical notations such as viewpoints, use case models, sequence diagrams, class diagrams, object behavior models and alternative supporting design knowledges.
+This document ensures the software design descriptions for the purpose of AppDermis application project. This document is prepared according to the “IEEE Standard for Information Technology– Systems Design – Software Design Descriptions – IEEE 1016 –2009”. This software design document provides the details of how the AppDermis software should have been done. The further particulars are offered by using graphical notations such as viewpoints, use case models, sequence diagrams, class diagrams, object behavior models and alternative supporting design knowledges.
 
 ## 1.1 Scope 
 
@@ -12,8 +11,8 @@ Software Design Document (SDD) is for a ground level system which will work as a
 
 ## 1.2 Purpose
 
-The purpose of the Software Design Document is to supply a definition of the design of a system wholly enough to grant for software development to progress by an understanding of what is to be done and how it is expected to built. The Software Design Document ensures knowledge essential to supply definition of the details for the software and system to be built.
- 
+Software Design Document (SDD) is for a ground level system which will work as a evidence of notion for the usege of building a system the supplies a ground level of functionality to represent applicability for wide scale production usege. Software Design is centered on the ground level system and crucial sections of the system. For this certain Software Design Document, the center is placed on generation of the documents and changes of the documents. The system will be used in association by other pre-actual systems and will be formed usually of a document interplay appearance that abstracts document interactions and usage of the document objects.
+
 ## 1.3 Intended audience
 
 In contradicton of the Software Requirements Specification (that is written for the purpose of client and user), most of this Software Design Description is written for engineers and designers or researchers who want to change and/or extend the existing reference implementation. In this way the Client is not going to be among the intended audience for this document, which is:
@@ -27,27 +26,28 @@ In contradicton of the Software Requirements Specification (that is written for 
 
 | **Term** | **Definition**| 
 | --- | --- |
-|User|Someone who interacts with the mobile phone application|
-|Database|Collection of all the information monitored for this application|
+|User|Person interacting with the app|
+|Database|Gathering all the information to be used in the application|
 |SDD|Software Design Description|
 |SRS|A document that entirely defines whole functions of a proposed system and the limitations under which it must operate|
 |Class Diagram|Describes the structure of a system|
 |Use-case Diagrams|Illustrates the relationships between use cases|
-|UML|Standardized modeling language enabling developers to specify, visualize, construct and document artifacts of a software system|
+|UML|Standardized modeling language that enables developers to delivers, visualize, configure and determine the structures of a software system|
 |Function|Identifies data elements that form part of the internal entity|
-|Application|An application, or application program, is a software program that runs on your computer or phone|
+|Application|Program running on computers or on the phone|
 |IEEE|Institution of Electrical Engineers|
 
 # 3. Conceptual model for software design descriptions 
- In this document, we will use a conceptual model for the SDD. Conceptual model mainly explains the context in which SDD is prepared and how it will be used. We planned to use multi-layered system architecture. Thus it will be easier to implement the project and add possible future features.
+ For that document, we are going to use conceptive pattern for the SDD. Conceptive pattern mostly clarifies the source in that SDD has prepared and how it is going to be used. We planned to use multi-layered system architecture. Thus, it is going to be much easier to apply to the project and join feasible future attributes.
 
 ## 3.1 Software design in context
- We planned to use object oriented approach and multi-layered system architecture. Thus we will increase to project implementation, adaptability and portability. Layers will help modularity, security and adaptability of the software. Using object oriented design and multi­layered architecture will be improved portability and integrality between components
+ We planned to use object-oriented approach and multi-layered system architecture. Thus, we will increase to project implementation, adaptability and portability. Layers will assistant the modularity, safety and adaptability of the software. Using object-oriented design and multi- layered architecture will improve portability and unity among supplementals.
 
 ## 3.2 Software design descriptions within the life cycle
- The key software life cycle product that drives this software design is the SRS we have prepared. The requirements in the SRS document (interface, functional, non­functional and logical database requirements)  specify the design of the project.
+ The key software life cycle product that drives this software design is the SRS we have prepared. The requirements in the SRS document (interface, functional, nonfunctional and logical database requirements) specify the design of the project.
 
 # 4. Design description information content
+
 ## 4.1 Introduction 
  Software Design Description of the AppDermis gives information about how AppDermis will be designed and implemented. This section will include information about SDD identification, identified design stakeholders and design concerns, selected design viewpoints with their type definitions of its allowed design elements and design languages, design views, design overlays and design rationale.
 
