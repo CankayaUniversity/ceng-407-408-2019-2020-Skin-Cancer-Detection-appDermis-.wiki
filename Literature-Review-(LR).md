@@ -1,0 +1,1 @@
+https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-DetectionappDermis-/blob/document/Ceng407AppDermisLR.pdf
