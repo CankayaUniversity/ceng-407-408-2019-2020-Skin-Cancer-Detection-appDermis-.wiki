@@ -1,0 +1,4 @@
+[AppDermis SRS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/master/wiki/Ceng407AppDermisSRS.pdf)
+
+
+
