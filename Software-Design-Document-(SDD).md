@@ -1,1 +1,1 @@
-[AppDermis SDD](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/master/wiki/Software-Design-Document-(SDD).pdf)
+[AppDermis SDD](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/wiki/Software-Design-Document-(SDD).pdf)
