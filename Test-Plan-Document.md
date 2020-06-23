@@ -1,1 +1,1 @@
-[Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/wiki/Ceng408AppDermisTestDocument.pdf)
+[Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Skin-Cancer-Detection-appDermis-/blob/document/wiki/Ceng408AppDermisReportTestDocument.pdf)
